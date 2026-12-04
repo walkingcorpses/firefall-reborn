@@ -2,6 +2,8 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-04 17:09 (UTC+0)** - Started: All original missions: 563 (285 achievement-type, 43 secret) with their 1715 objectives and 442 rewards
+
 - **2026-12-04 15:02 (UTC+0)** - Started: All original missions: 563 (285 achievement-type, 43 secret) with their 1715 objectives and 442 rewards
 
 - **2026-11-26 07:32 (UTC+0)** - Back to Copacabana

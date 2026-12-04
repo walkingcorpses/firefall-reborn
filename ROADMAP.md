@@ -117,23 +117,27 @@ pc <typeId>` or `\horde <typeId> [count [radius]]` (type 528 = Melded Aranha) wa
 - [~] Drops: loot tables, crystite/resources, salvage _(started 2026-11-18 13:51 (UTC+0))_
 
 ### 3C - Quests and story
-- [~] **All original missions: 563** (285 achievement-type, 43 secret) with their **1715 objectives** and **442 rewards** _(started 2026-12-04 15:02 (UTC+0))_
+- [~] **All original missions: 563** (285 achievement-type, 43 secret) with their **1715 objectives** and **442 rewards** _(started 2026-12-04 17:09 (UTC+0))_
       2026-11-26: real missions started - objective waypoints in the data are chunk-local; tools/mission_waypoints.py turns
-      them into world positions (checked against the wiki's Copacabana SIN Tower). Done: "SIN Uplink: Copacabana" (469) and
-      "Travel to the Cliff-side Cave North of Copacabana" (475), "Investigate Verides SIN Relay Station" (470), "ARES Job Board
-      Introduction" (505), "SIN Uplink Repaired: Copacabana" (636, after 469), "Down the Squid Hole" (163), "Back to Copacabana" (851), "One Man's Salvage" (492, Oilspill + the Thresher Lounge), "Cargo Hunt" (167, carry the
-      Cargo from the Broken Shores ruins); real names in the
-      game's tracker, start when you come near.
-      TO DO (owner: keep the game as close to the original as possible):
-      - replace the 18 stand-in Copacabana missions (missions/448.json, givers Choi/Abrams/Spicy Al/Crank/Teobalde/Alvaro;
-        Liu's 4 invented bounties removed 2026-12-04, the Big Game creatures stay),
-        written 2026-11-26 before the real data was found) with real ones
-      - the golden path after Mission 01 (clientmissions::GoldenPath set 124): 867 "Gearing Up: Repairing Gear" (Battleframe
-        Garage repair), 866 perks (garage Perks tab), 869 "Gearing Up: Salvaging and Tinkering" (Talk to Ratchet, salvage
-        her trinket, Talk to Crank, augment a weapon) - needs Ratchet (monster 502) placed and garage/salvage/augment objectives
-      - 448 "Receive a Scan Hammer and Thumper", 473 "Assist the Accord Thumper North of Copacabana"
-      - the Copacabana Job Board (-377, -455, wiki) and the ARES jobs; the wiki's "Mission" page chains are BETA (removed by
-        1.0) - use them only where the final game has nothing
+      them into world positions (checked against the wiki's Copacabana SIN Tower).
+      2026-12-04: ALL invented missions removed (14 stand-ins + Liu's 4 bounties) and the 9 hand-placed camps with them.
+      Coral Forest now has 27 real missions from clientmissions (each with its "source" in missions/448.json):
+      - tutorial chain 23 in the real order (clientmissions::MissionChains): 469 > 475 > 470 > 471 > 472 > 633 > 508 > 851 >
+        636 > 849, plus 448 Scan Hammer and Thumper (after 851)
+      - Copacabana area: 505 Job Board intro > 399 ARES Team in Action, 163 Down the Squid Hole, 473 Assist the Accord
+        Thumper, 474 Melding Signature, 867 > 869 Gearing Up (Ratchet placed beside Crank), 1025 The Red Bean Store
+      - further out: 492 > 496 Oilspill (Thump Dump), 167 Cargo Hunt, 166 The Bridge, 161 The Handoff
+      - location dailies (once per day): 7 Chemical Analysis, 426 Leader of the Pack (White Wargrim), 429 Delving Deep
+      - counting dailies (MatrixSession.Dailies.cs): 3 a day at random out of 10 (Wall Trophies, Roving Poacher, Stem the
+        Tide, Grounded, Gone Fishing, Bandit Bashing, Itchy Trigger Finger, Pretty Baubles, Thumper Lover, Waste Not), counts
+        from the wiki's "Daily Mission" page
+      New step types: anyOf/pair (any one of several spots), event (talk, terminal, buy, use, salvage, any counter), defend
+      (waves at a spot), give (items handed over).
+      LEFT (no data survives or a system is missing): 866 perks + the augment/repair objectives (no perk/augment/repair
+      system), 493/504 parasite sample (no position for the Nautilus facility), 868 ARES Response Requested (no thumper
+      position), 472's Strifebringers + Cpl Platt and 474's signature source (no positions), 639/635/671/377/479 (client UI
+      or no position), Chosen dailies 239/434/662-672 (no Chosen invasions yet), resonator donations 437/440/441 (no
+      donation system), Accord (instanced) missions = "Campaign" below, other zones (Sertao 536/539/588).
 - [~] **Campaign (golden path)**: Accord missions 1-22 in order (Everything is Shadow ... Homecoming), level gates 9-18+
 - [ ] **Arcs and job boards**: 233 named open-world story/job lines (Indexing the Shipments, Chain Reaction, ...)
 - [ ] **Daily and repeatable** missions, **bounties**, **challenges**, mission ledger UI
@@ -408,6 +412,7 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-04 17:09 (UTC+0): Started: All original missions: 563 (285 achievement-type, 43 secret) with their 1715 objectives and 442 rewards
 - 2026-12-04 15:02 (UTC+0): Started: All original missions: 563 (285 achievement-type, 43 secret) with their 1715 objectives and 442 rewards
 - 2026-11-26 07:32 (UTC+0): Back to Copacabana
 - 2026-11-26 07:28 (UTC+0): Four more real missions
