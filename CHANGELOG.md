@@ -2,6 +2,8 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-04 17:43 (UTC+0)** - Started: Vendors, quartermasters, the Red Bean Store and other shops (RB is earned in game, see "Store and premium currency")
+
 - **2026-12-04 17:32 (UTC+0)** - Started: Vendors, quartermasters, the Red Bean Store and other shops (RB is earned in game, see "Store and premium currency")
 
 - **2026-12-04 17:09 (UTC+0)** - Started: All original missions: 563 (285 achievement-type, 43 secret) with their 1715 objectives and 442 rewards
