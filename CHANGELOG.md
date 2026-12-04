@@ -2,6 +2,8 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-04 18:01 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
 - **2026-12-04 17:43 (UTC+0)** - Started: Vendors, quartermasters, the Red Bean Store and other shops (RB is earned in game, see "Store and premium currency")
 
 - **2026-12-04 17:32 (UTC+0)** - Started: Vendors, quartermasters, the Red Bean Store and other shops (RB is earned in game, see "Store and premium currency")
