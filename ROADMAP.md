@@ -117,14 +117,16 @@ pc <typeId>` or `\horde <typeId> [count [radius]]` (type 528 = Melded Aranha) wa
 - [~] Drops: loot tables, crystite/resources, salvage _(started 2026-11-18 13:51 (UTC+0))_
 
 ### 3C - Quests and story
-- [~] **All original missions: 563** (285 achievement-type, 43 secret) with their **1715 objectives** and **442 rewards**
+- [~] **All original missions: 563** (285 achievement-type, 43 secret) with their **1715 objectives** and **442 rewards** _(started 2026-12-04 15:02 (UTC+0))_
       2026-11-26: real missions started - objective waypoints in the data are chunk-local; tools/mission_waypoints.py turns
       them into world positions (checked against the wiki's Copacabana SIN Tower). Done: "SIN Uplink: Copacabana" (469) and
       "Travel to the Cliff-side Cave North of Copacabana" (475), "Investigate Verides SIN Relay Station" (470), "ARES Job Board
-      Introduction" (505), "SIN Uplink Repaired: Copacabana" (636, after 469), "Down the Squid Hole" (163), "Back to Copacabana" (851); real names in the
+      Introduction" (505), "SIN Uplink Repaired: Copacabana" (636, after 469), "Down the Squid Hole" (163), "Back to Copacabana" (851), "One Man's Salvage" (492, Oilspill + the Thresher Lounge), "Cargo Hunt" (167, carry the
+      Cargo from the Broken Shores ruins); real names in the
       game's tracker, start when you come near.
       TO DO (owner: keep the game as close to the original as possible):
-      - replace the 18 stand-in Copacabana missions (missions/448.json, givers Choi/Abrams/Spicy Al/Crank/Teobalde/Alvaro/Liu,
+      - replace the 18 stand-in Copacabana missions (missions/448.json, givers Choi/Abrams/Spicy Al/Crank/Teobalde/Alvaro;
+        Liu's 4 invented bounties removed 2026-12-04, the Big Game creatures stay),
         written 2026-11-26 before the real data was found) with real ones
       - the golden path after Mission 01 (clientmissions::GoldenPath set 124): 867 "Gearing Up: Repairing Gear" (Battleframe
         Garage repair), 866 perks (garage Perks tab), 869 "Gearing Up: Salvaging and Tinkering" (Talk to Ratchet, salvage
@@ -406,6 +408,7 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-04 15:02 (UTC+0): Started: All original missions: 563 (285 achievement-type, 43 secret) with their 1715 objectives and 442 rewards
 - 2026-11-26 07:32 (UTC+0): Back to Copacabana
 - 2026-11-26 07:28 (UTC+0): Four more real missions
 - 2026-11-26 07:20 (UTC+0): Real missions
