@@ -2,6 +2,8 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 06:06 (UTC+0)** - Started: Reputation with the 50 factions; faction relations drive who attacks whom Started 2026-12-05: reputation per character with every faction that has tiers (start/min/max and tier nam...
+
 - **2026-12-05 05:43 (UTC+0)** - Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you
 
 Two follow-ups to the Chosen Thumper event:
