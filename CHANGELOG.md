@@ -2,6 +2,24 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 04:36 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
+  ![Faction skirmishes are in, built from Firefall's own Crossfire event (Sept 2014, then part of the regular rotation of dynamic events). Out in New Eden you can now run into a battle that has nothing to do with you, until you join in.
+
+Two kinds, as the original wiki describes them:
+- An Accord squad under attack. Four Accord soldiers hold out against bandits (near Copacabana) or the Chosen (elsewhere). A Convoy Driver radios the original voiced line: 'That's an Accord patrol under attack! Go provide backup!' Help them wipe out the attackers. Your shots pass through the soldiers, so you can't hit your own side.
+- A firefight between the Chosen and another hostile force: bandits, or the Ophanim away from Copacabana. Everyone there is hostile. Eliminate all combatants.
+
+New under the hood: NPCs of different factions now really fight each other. They run into range, aim, shoot and kill each other, with hit reactions and deaths for everyone to see. Their damage to each other is capped, so a fight lasts a minute or two and players decide it. Tested: uncapped, an Accord squad wiped 4 bandits in 38 seconds on its own; capped, the same fight took about 1:50 with one soldier lost.
+
+When it shows up: about every 20-35 minutes, 50-70 m from a player out in the open (never in hubs, never two close together). An unfinished one moves on after 10 minutes.
+
+Reward when every non-Accord fighter is down: 3,500 XP and 100-150 Crystite for everyone within 150 m, event red beans, a world-event count, and progress on the game's own achievement 'Complete 3 Crossfire Events'.
+
+Tested in the real client: both kinds spawned, fought, and paid out. A player joining in killed the attackers and no Accord soldier was hit.
+
+Not in yet: the map marker, picking a side in the Chosen firefight, and the Crossfire title and perk unlocks. The Ophanim version was not seen in a test yet (the test area is near Copacabana, where it is always bandits). Left on this roadmap item: Chosen thumper attacks (drop pods landing on your thumper).](images/progress/2026-12-05_043635_1.jpg)
+
 - **2026-12-05 03:51 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 
   ![Melding Tornadoes now roam New Eden again. Firefall's original tornado was still in the game files, but it showed up invisible when spawned. We traced why: the funnel is a separate effect that the old servers kept switching on. With that effect restored, the real swirling purple tornado, with its darkened sky, is back over the jungle.
