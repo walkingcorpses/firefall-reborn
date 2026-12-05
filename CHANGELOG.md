@@ -2,6 +2,16 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 07:32 (UTC+0)** - New wandering encounter from the original game: the Distress Beacon. In the original, a player out in Coral Forest would find an Accord supply crate with a distress beacon on it - and it was a trap.
+- Every 20-35 minutes while you are out in the open, an "Accord Distress Beacon" marker appears 30-50 m away (the game's own marker), at an Accord supply crate with its yellow beacon lights.
+- Use the crate: it throws you into the air and bandits break out and run off with the supplies.
+- After a few seconds they turn and fight. Each bandit you kill drops a Stolen Supplies crate (the marker changes to "Stolen Supplies") worth 20-35 Crystite.
+- Get all the supplies back: everyone within 150 m gets 1,500 XP.
+- Not yet: the short stun after the launch (the original also disabled you for a moment).
+Tested in the live client: from the marker to the last crate and the payout.
+
+  ![New wandering encounter: the Distress Beacon](images/progress/2026-12-05_073214_1.jpg)
+
 - **2026-12-05 07:13 (UTC+0)** - New wandering encounters from the original game: Super Bugs. In the original, a player out in Coral Forest would hear a loud rumbling and get a map marker to something that looked normal - until it was not. Two of the three kinds are back:
 - Every 25-40 minutes while you are out in the open, a "Seismic Activity Detected" marker appears 40-60 m away (the game's own marker for it).
 - Aranha nest: shoot the nest open and Kalidor the Giant comes out, a named Giant Aranha who keeps calling small Aranha to help him.

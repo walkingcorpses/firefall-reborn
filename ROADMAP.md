@@ -242,7 +242,9 @@ are recreated **however we see fit**. They do not have to match the original; th
 - [~] Chat, squads, **armies (guilds)**, friends list, emotes, social
 - [ ] **Sandsharks render untextured grey** (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
       81337 Toxic Sandshark / Vomica, 96477 Nightmare Toxic Sandshark); same warpaint palettes as creatures that render fine,
-      so the textures themselves look missing. Super Bugs (Sandshark) is out of the event rotation until this is solved
+      so the textures themselves look missing. Owner: the real ones "had see-through bits" - so suspect a transparent /
+      refractive material or shader that does not draw (look at the chassis material/shader, not only the texture files).
+      Super Bugs (Sandshark) is out of the event rotation until this is solved
 - [ ] Spectator/replay (the client supports NSR replays), screenshots/photo mode
 - [ ] Settings UI for Reborn (difficulty, mode, world name, invite policy)
 - [ ] Controller support check, key rebinding, accessibility
@@ -416,6 +418,13 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-05 07:32 (UTC+0): New wandering encounter from the original game: the Distress Beacon. In the original, a player out in Coral Forest would find an Accord supply crate with a distress beacon on it - and it was a trap.
+- Every 20-35 minutes while you are out in the open, an "Accord Distress Beacon" marker appears 30-50 m away (the game's own marker), at an Accord supply crate with its yellow beacon lights.
+- Use the crate: it throws you into the air and bandits break out and run off with the supplies.
+- After a few seconds they turn and fight. Each bandit you kill drops a Stolen Supplies crate (the marker changes to "Stolen Supplies") worth 20-35 Crystite.
+- Get all the supplies back: everyone within 150 m gets 1,500 XP.
+- Not yet: the short stun after the launch (the original also disabled you for a moment).
+Tested in the live client: from the marker to the last crate and the payout.
 - 2026-12-05 07:13 (UTC+0): New wandering encounters from the original game: Super Bugs. In the original, a player out in Coral Forest would hear a loud rumbling and get a map marker to something that looked normal - until it was not. Two of the three kinds are back:
 - Every 25-40 minutes while you are out in the open, a "Seismic Activity Detected" marker appears 40-60 m away (the game's own marker for it).
 - Aranha nest: shoot the nest open and Kalidor the Giant comes out, a named Giant Aranha who keeps calling small Aranha to help him.

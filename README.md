@@ -34,11 +34,23 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_073214_1.jpg"><img src="images/progress/2026-12-05_073214_1.jpg" width="49%" alt="New wandering encounter: the Distress Beacon"></a>
   <a href="images/progress/2026-12-05_071306_1.jpg"><img src="images/progress/2026-12-05_071306_1.jpg" width="49%" alt="New wandering encounters: Super Bugs (Kalidor the Giant, Akreatrix the Untame)"></a>
   <a href="images/progress/2026-12-05_065412_1.jpg"><img src="images/progress/2026-12-05_065412_1.jpg" width="49%" alt="New world event: the Bandit Cache"></a>
   <a href="images/progress/2026-12-05_062931_1.jpg"><img src="images/progress/2026-12-05_062931_1.jpg" width="49%" alt="Enemy AI: real combat movement, no more endless side-stepping"></a>
-  <a href="images/progress/2026-12-05_054312_1.jpg"><img src="images/progress/2026-12-05_054312_1.jpg" width="49%" alt="Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you Two follow-ups to the Chosen Thumper event: 1."></a>
 </p>
+
+**New wandering encounter: the Distress Beacon** - *2026-12-05 07:32 (UTC+0)*
+
+New wandering encounter from the original game: the Distress Beacon. In the original, a player out in Coral Forest would find an Accord supply crate with a distress beacon on it - and it was a trap.
+- Every 20-35 minutes while you are out in the open, an "Accord Distress Beacon" marker appears 30-50 m away (the game's own marker), at an Accord supply crate with its yellow beacon lights.
+- Use the crate: it throws you into the air and bandits break out and run off with the supplies.
+- After a few seconds they turn and fight. Each bandit you kill drops a Stolen Supplies crate (the marker changes to "Stolen Supplies") worth 20-35 Crystite.
+- Get all the supplies back: everyone within 150 m gets 1,500 XP.
+- Not yet: the short stun after the launch (the original also disabled you for a moment).
+Tested in the live client: from the marker to the last crate and the payout.
+
+---
 
 **New wandering encounters: Super Bugs (Kalidor the Giant, Akreatrix the Untame)** - *2026-12-05 07:13 (UTC+0)*
 
@@ -79,20 +91,6 @@ Enemy AI no longer just side-steps left and right while shooting you. Reported b
 - Out of combat, creatures and enemies now wander a little around their spawn instead of standing frozen.
 Tested in the live client with troopers, a sniper, a Juggernaut, a bandit, a Vile Carcass and an Aranha, measuring each one's distance and movement every second.
 Not yet: cover, dive rolls/jukes and squad tactics (the game's behaviour trees were server-side and are lost; these come with the Phase 3 AI behaviours item).
-
----
-
-**Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you Two follow-ups to the Chosen Thumper event: 1.** - *2026-12-05 05:43 (UTC+0)*
-
-Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you
-
-Two follow-ups to the Chosen Thumper event:
-
-1. The Chosen Heavy Thumper Turret now fires at players. It aims at the nearest player in sight within 60 m and hits for 1,375 every 0.9 seconds (a quarter of its weapon's 5,500 damage, which is our tuning). Seizing the thumper still means taking the turret out first, and now it fights back. This works for any enemy turret we place from now on.
-
-2. Bug fix: the Chosen Juggernaut (Strike Teams, outpost sieges, Chosen Thumpers) could kill a full-health level-40 battleframe in one hit: 480,392 damage. Its gatling's 110-round burst was counted as 110 shotgun pellets landing at once. It is the only weapon in the game data built that way. It now hits for one round at a time: about 4,400 per shot at level 40.
-
-Screenshot: my test frame, downed in the open in front of the Chosen Thumper by its guards and turret. Fighting it standing still without cover is not recommended.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -112,7 +110,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 144 roadmap items done) - last update 2026-12-05 07:13 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 144 roadmap items done) - last update 2026-12-05 07:32 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
