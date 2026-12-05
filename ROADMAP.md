@@ -413,6 +413,15 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-05 05:43 (UTC+0): Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you
+
+Two follow-ups to the Chosen Thumper event:
+
+1. The Chosen Heavy Thumper Turret now fires at players. It aims at the nearest player in sight within 60 m and hits for 1,375 every 0.9 seconds (a quarter of its weapon's 5,500 damage, which is our tuning). Seizing the thumper still means taking the turret out first, and now it fights back. This works for any enemy turret we place from now on.
+
+2. Bug fix: the Chosen Juggernaut (Strike Teams, outpost sieges, Chosen Thumpers) could kill a full-health level-40 battleframe in one hit: 480,392 damage. Its gatling's 110-round burst was counted as 110 shotgun pellets landing at once. It is the only weapon in the game data built that way. It now hits for one round at a time: about 4,400 per shot at level 40.
+
+Screenshot: my test frame, downed in the open in front of the Chosen Thumper by its guards and turret. Fighting it standing still without cover is not recommended.
 - 2026-12-05 05:30 (UTC+0): Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 - 2026-12-05 05:22 (UTC+0): Started: SIN: SIN uplink towers, SIN imprints (collectibles), SIN cards (604 templates) Started 2026-12-05: outpost sieges at Broken Shores, Northern Shores and Nutretic Processing (the out...
 - 2026-12-05 05:05 (UTC+0): Done: Event director that spawns encounters on a timer and by player count ("Legend of the Accord" - 100 events) Built 2026-12-05: every world event runs on its own per-player timer (mor...

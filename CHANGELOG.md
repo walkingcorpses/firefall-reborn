@@ -2,6 +2,26 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 05:43 (UTC+0)** - Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you
+
+Two follow-ups to the Chosen Thumper event:
+
+1. The Chosen Heavy Thumper Turret now fires at players. It aims at the nearest player in sight within 60 m and hits for 1,375 every 0.9 seconds (a quarter of its weapon's 5,500 damage, which is our tuning). Seizing the thumper still means taking the turret out first, and now it fights back. This works for any enemy turret we place from now on.
+
+2. Bug fix: the Chosen Juggernaut (Strike Teams, outpost sieges, Chosen Thumpers) could kill a full-health level-40 battleframe in one hit: 480,392 damage. Its gatling's 110-round burst was counted as 110 shotgun pellets landing at once. It is the only weapon in the game data built that way. It now hits for one round at a time: about 4,400 per shot at level 40.
+
+Screenshot: my test frame, downed in the open in front of the Chosen Thumper by its guards and turret. Fighting it standing still without cover is not recommended.
+
+  ![Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you
+
+Two follow-ups to the Chosen Thumper event:
+
+1. The Chosen Heavy Thumper Turret now fires at players. It aims at the nearest player in sight within 60 m and hits for 1,375 every 0.9 seconds (a quarter of its weapon's 5,500 damage, which is our tuning). Seizing the thumper still means taking the turret out first, and now it fights back. This works for any enemy turret we place from now on.
+
+2. Bug fix: the Chosen Juggernaut (Strike Teams, outpost sieges, Chosen Thumpers) could kill a full-health level-40 battleframe in one hit: 480,392 damage. Its gatling's 110-round burst was counted as 110 shotgun pellets landing at once. It is the only weapon in the game data built that way. It now hits for one round at a time: about 4,400 per shot at level 40.
+
+Screenshot: my test frame, downed in the open in front of the Chosen Thumper by its guards and turret. Fighting it standing still without cover is not recommended.](images/progress/2026-12-05_054312_1.jpg)
+
 - **2026-12-05 05:30 (UTC+0)** - Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 
   ![Another original world event is back: the Chosen Thumper. The developers disabled it 'for review' in patch 1.0.1786, so few players ever saw it.

@@ -34,11 +34,25 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_054312_1.jpg"><img src="images/progress/2026-12-05_054312_1.jpg" width="49%" alt="Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you Two follow-ups to the Chosen Thumper event: 1."></a>
   <a href="images/progress/2026-12-05_053055_1.jpg"><img src="images/progress/2026-12-05_053055_1.jpg" width="49%" alt="Another original world event is back: the Chosen Thumper."></a>
   <a href="images/progress/2026-12-05_052227_1.jpg"><img src="images/progress/2026-12-05_052227_1.jpg" width="49%" alt="New world event: the Chosen besiege Accord outposts."></a>
   <a href="images/progress/2026-12-05_050511_1.jpg"><img src="images/progress/2026-12-05_050511_1.jpg" width="49%" alt="The event director is in."></a>
-  <a href="images/progress/2026-12-05_045410_1.jpg"><img src="images/progress/2026-12-05_045410_1.jpg" width="49%" alt="The world-events roadmap item is finished."></a>
 </p>
+
+**Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you Two follow-ups to the Chosen Thumper event: 1.** - *2026-12-05 05:43 (UTC+0)*
+
+Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you
+
+Two follow-ups to the Chosen Thumper event:
+
+1. The Chosen Heavy Thumper Turret now fires at players. It aims at the nearest player in sight within 60 m and hits for 1,375 every 0.9 seconds (a quarter of its weapon's 5,500 damage, which is our tuning). Seizing the thumper still means taking the turret out first, and now it fights back. This works for any enemy turret we place from now on.
+
+2. Bug fix: the Chosen Juggernaut (Strike Teams, outpost sieges, Chosen Thumpers) could kill a full-health level-40 battleframe in one hit: 480,392 damage. Its gatling's 110-round burst was counted as 110 shotgun pellets landing at once. It is the only weapon in the game data built that way. It now hits for one round at a time: about 4,400 per shot at level 40.
+
+Screenshot: my test frame, downed in the open in front of the Chosen Thumper by its guards and turret. Fighting it standing still without cover is not recommended.
+
+---
 
 **Another original world event is back: the Chosen Thumper.** - *2026-12-05 05:30 (UTC+0)*
 
@@ -55,12 +69,6 @@ Started: SIN: SIN uplink towers, SIN imprints (collectibles), SIN cards (604 tem
 **The event director is in.** - *2026-12-05 05:05 (UTC+0)*
 
 Done: Event director that spawns encounters on a timer and by player count ("Legend of the Accord" - 100 events) Built 2026-12-05: every world event runs on its own per-player timer (mor...
-
----
-
-**The world-events roadmap item is finished.** - *2026-12-05 04:54 (UTC+0)*
-
-Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -80,7 +88,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 143 roadmap items done) - last update 2026-12-05 05:30 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 143 roadmap items done) - last update 2026-12-05 05:43 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
