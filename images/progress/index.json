@@ -1,5 +1,11 @@
 [
  {
+  "file": "images/progress/2026-12-05_052227_1.jpg",
+  "caption": "New world event: the Chosen besiege Accord outposts.",
+  "text": "Started: SIN: SIN uplink towers, SIN imprints (collectibles), SIN cards (604 templates) Started 2026-12-05: outpost sieges at Broken Shores, Northern Shores and Nutretic Processing (the out...",
+  "when": "2026-12-05 05:22 (UTC+0)"
+ },
+ {
   "file": "images/progress/2026-12-05_050511_1.jpg",
   "caption": "The event director is in.",
   "text": "Done: Event director that spawns encounters on a timer and by player count (\"Legend of the Accord\" - 100 events) Built 2026-12-05: every world event runs on its own per-player timer (mor...",

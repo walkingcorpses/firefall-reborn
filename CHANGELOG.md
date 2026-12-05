@@ -2,6 +2,23 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 05:22 (UTC+0)** - Started: SIN: SIN uplink towers, SIN imprints (collectibles), SIN cards (604 templates) Started 2026-12-05: outpost sieges at Broken Shores, Northern Shores and Nutretic Processing (the out...
+
+  ![New world event: the Chosen besiege Accord outposts.
+
+Where: Broken Shores, Northern Shores and Nutretic Processing. Each outpost's own SIN uplink tower stands where the 2016 recording has it. Go within 200 m of one and a siege comes every 30-45 minutes, one at a time per outpost.
+
+How it plays, built from Accord Command's original voiced lines:
+- 'Chosen have begun their attack': Chosen Shock Troopers, Snipers and Juggernauts come in waves every 25 seconds, aiming for the tower, not you.
+- The SIN uplink is shielded by 3 shield generators, and the Chosen go for those first ('One of the shield generators is under attack', 'A second generator is down...'). Once all three fall, the uplink itself can be hit.
+- Hold the uplink for 4 minutes: Outpost defended, +3,500 XP and +105 Crystite for everyone within 120 m.
+- If the uplink falls ('The SIN uplink has just been destroyed. The STIZ relay has been lost.'), a homing beacon drops 20 seconds later. Use it (E) and defend it for 60 seconds while it calls a new uplink: Outpost reclaimed, +3,500 XP and +56 Crystite. Lose the beacon and the outpost stays with the Chosen.
+Rewards are the wiki's (defence 3,500 XP + 105, reclamation 3,500 XP + 56), and sieges count toward 'Legend of the Accord'. A running siege shows on the map with the game's 'Defend' marker.
+
+Screenshots: the Broken Shores SIN uplink under attack with its Defend marker, and the Chosen going for the homing beacon after the tower fell (a test with weakened shields so the whole cycle fits in two minutes).
+
+Not in yet: the uplinks only stand during a siege, a lost outpost is not remembered afterwards, and SIN coverage for the map comes later. Full-health sieges are untested; the timing may need tuning.](images/progress/2026-12-05_052227_1.jpg)
+
 - **2026-12-05 05:05 (UTC+0)** - Done: Event director that spawns encounters on a timer and by player count ("Legend of the Accord" - 100 events) Built 2026-12-05: every world event runs on its own per-player timer (mor...
 
   ![The event director is in. Running world events now appear on your map and minimap, the way SIN towers showed them in the original game.

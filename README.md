@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_052227_1.jpg"><img src="images/progress/2026-12-05_052227_1.jpg" width="49%" alt="New world event: the Chosen besiege Accord outposts."></a>
   <a href="images/progress/2026-12-05_050511_1.jpg"><img src="images/progress/2026-12-05_050511_1.jpg" width="49%" alt="The event director is in."></a>
   <a href="images/progress/2026-12-05_045410_1.jpg"><img src="images/progress/2026-12-05_045410_1.jpg" width="49%" alt="The world-events roadmap item is finished."></a>
   <a href="images/progress/2026-12-05_044652_1.jpg"><img src="images/progress/2026-12-05_044652_1.jpg" width="49%" alt="Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios &#x27;That&#x27;s an Accord patrol und..."></a>
-  <a href="images/progress/2026-12-05_043635_1.jpg"><img src="images/progress/2026-12-05_043635_1.jpg" width="49%" alt="Faction skirmishes are in, built from Firefall&#x27;s own Crossfire event (Sept 2014, then part of the regular rotation of dynamic events)."></a>
 </p>
+
+**New world event: the Chosen besiege Accord outposts.** - *2026-12-05 05:22 (UTC+0)*
+
+Started: SIN: SIN uplink towers, SIN imprints (collectibles), SIN cards (604 templates) Started 2026-12-05: outpost sieges at Broken Shores, Northern Shores and Nutretic Processing (the out...
+
+---
 
 **The event director is in.** - *2026-12-05 05:05 (UTC+0)*
 
@@ -55,12 +61,6 @@ Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding
 **Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol und...** - *2026-12-05 04:46 (UTC+0)*
 
 Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol under attack! Go provide backup!' The bandits who jumped them are already down at their feet.
-
----
-
-**Faction skirmishes are in, built from Firefall's own Crossfire event (Sept 2014, then part of the regular rotation of dynamic events).** - *2026-12-05 04:36 (UTC+0)*
-
-Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -80,14 +80,14 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 41%** (47 of 143 roadmap items done) - last update 2026-12-05 05:05 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 143 roadmap items done) - last update 2026-12-05 05:22 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
 | Phase 0 - Make it run (DONE) | `████████████` 100% | 7/7 |
 | Phase 1 - Launcher and install (DONE) | `████████████` 100% | 10/10 |
 | Phase 2 - Steam: achievements, friends, invites | `███████████░` 92% | 10/12 |
-| Phase 3 - The game itself (server side, from the game's own data) | `█████░░░░░░░` 45% | 9/41 |
+| Phase 3 - The game itself (server side, from the game's own data) | `██████░░░░░░` 46% | 9/41 |
 | Phase 4 - Single player vs multiplayer | `█░░░░░░░░░░░` 7% | 0/7 |
 | Phase 5 - Polish and what the deep search found missing | `██░░░░░░░░░░` 18% | 1/11 |
 | Phase 6 - Modernisation: make it look and feel like it was made today | `░░░░░░░░░░░░` 0% | 0/33 |
