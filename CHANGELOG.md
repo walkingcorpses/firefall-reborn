@@ -2,6 +2,19 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 06:29 (UTC+0)** - Enemy AI no longer just side-steps left and right while shooting you. Reported by a player: in a fight, enemies ran to about 12 m and then strafed side to side forever. Every enemy type was checked against what survives of the game's own behaviour data (archetype names and tuning: combat distance, distance jitter, walk-in-combat, strafe chance, leash distance, wander distance), and movement is now per type:
+- Soldiers (Chosen troopers, bandits, Accord, Ophanim...): pick a firing spot at their own combat distance (20-30 m by their data) on a flank of you, with a clear line of fire, run there (walk the last few metres), hold it for 3-6 seconds firing bursts, then move to a new spot. Get too close and they back off.
+- Move-then-fire enemies (e.g. Vile Carcass): advance, stop, and only shoot while standing; they hold a spot 2.5-4.5 s.
+- Snipers: stay back at range, hold a spot 8-14 s, and only fire standing still.
+- Stationary types stay put; only the monsters whose data says they strafe still side-step.
+- Melee creatures: run in and bite; fixed one that kept running on the spot when it reached you.
+- Leash: enemies give up the chase when you are too far from where they spawned (their data, else 60 m plus their sight range) and walk back home.
+- Out of combat, creatures and enemies now wander a little around their spawn instead of standing frozen.
+Tested in the live client with troopers, a sniper, a Juggernaut, a bandit, a Vile Carcass and an Aranha, measuring each one's distance and movement every second.
+Not yet: cover, dive rolls/jukes and squad tactics (the game's behaviour trees were server-side and are lost; these come with the Phase 3 AI behaviours item).
+
+  ![Enemy AI: real combat movement, no more endless side-stepping](images/progress/2026-12-05_062931_1.jpg)
+
 - **2026-12-05 06:06 (UTC+0)** - Started: Reputation with the 50 factions; faction relations drive who attacks whom Started 2026-12-05: reputation per character with every faction that has tiers (start/min/max and tier nam...
 
 - **2026-12-05 05:43 (UTC+0)** - Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you
