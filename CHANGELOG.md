@@ -2,6 +2,10 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 04:46 (UTC+0)** - Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol under attack! Go provide backup!' The bandits who jumped them are already down at their feet.
+
+  ![Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol under attack! Go provide backup!' The bandits who jumped them are already down at their feet.](images/progress/2026-12-05_044652_1.jpg)
+
 - **2026-12-05 04:36 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 
   ![Faction skirmishes are in, built from Firefall's own Crossfire event (Sept 2014, then part of the regular rotation of dynamic events). Out in New Eden you can now run into a battle that has nothing to do with you, until you join in.

@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_044652_1.jpg"><img src="images/progress/2026-12-05_044652_1.jpg" width="49%" alt="Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios &#x27;That&#x27;s an Accord patrol und..."></a>
   <a href="images/progress/2026-12-05_043635_1.jpg"><img src="images/progress/2026-12-05_043635_1.jpg" width="49%" alt="Faction skirmishes are in, built from Firefall&#x27;s own Crossfire event (Sept 2014, then part of the regular rotation of dynamic events)."></a>
   <a href="images/progress/2026-12-05_035133_1.jpg"><img src="images/progress/2026-12-05_035133_1.jpg" width="49%" alt="Melding Tornadoes now roam New Eden again."></a>
   <a href="images/progress/2026-12-05_025850_1.jpg"><img src="images/progress/2026-12-05_025850_1.jpg" width="49%" alt="Crashed LGVs are back, built the way the archived wiki describes them and with the game&#x27;s own pieces: the Crashed LGV wreck, the Data-Wor..."></a>
-  <a href="images/progress/2026-12-05_023030_1.jpg"><img src="images/progress/2026-12-05_023030_1.jpg" width="49%" alt="Chosen Strike Teams are in."></a>
 </p>
+
+**Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol und...** - *2026-12-05 04:46 (UTC+0)*
+
+Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol under attack! Go provide backup!' The bandits who jumped them are already down at their feet.
+
+---
 
 **Faction skirmishes are in, built from Firefall's own Crossfire event (Sept 2014, then part of the regular rotation of dynamic events).** - *2026-12-05 04:36 (UTC+0)*
 
@@ -53,12 +59,6 @@ Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Meld
 ---
 
 **Crashed LGVs are back, built the way the archived wiki describes them and with the game's own pieces: the Crashed LGV wreck, the Data-Wor...** - *2026-12-05 02:58 (UTC+0)*
-
-Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
-
----
-
-**Chosen Strike Teams are in.** - *2026-12-05 02:30 (UTC+0)*
 
 Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 <!--/SHOTS-->
@@ -80,7 +80,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 40%** (45 of 143 roadmap items done) - last update 2026-12-05 04:36 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 40%** (45 of 143 roadmap items done) - last update 2026-12-05 04:46 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
