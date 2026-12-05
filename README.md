@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_053055_1.jpg"><img src="images/progress/2026-12-05_053055_1.jpg" width="49%" alt="Another original world event is back: the Chosen Thumper."></a>
   <a href="images/progress/2026-12-05_052227_1.jpg"><img src="images/progress/2026-12-05_052227_1.jpg" width="49%" alt="New world event: the Chosen besiege Accord outposts."></a>
   <a href="images/progress/2026-12-05_050511_1.jpg"><img src="images/progress/2026-12-05_050511_1.jpg" width="49%" alt="The event director is in."></a>
   <a href="images/progress/2026-12-05_045410_1.jpg"><img src="images/progress/2026-12-05_045410_1.jpg" width="49%" alt="The world-events roadmap item is finished."></a>
-  <a href="images/progress/2026-12-05_044652_1.jpg"><img src="images/progress/2026-12-05_044652_1.jpg" width="49%" alt="Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios &#x27;That&#x27;s an Accord patrol und..."></a>
 </p>
+
+**Another original world event is back: the Chosen Thumper.** - *2026-12-05 05:30 (UTC+0)*
+
+Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
+---
 
 **New world event: the Chosen besiege Accord outposts.** - *2026-12-05 05:22 (UTC+0)*
 
@@ -55,12 +61,6 @@ Done: Event director that spawns encounters on a timer and by player count ("Leg
 **The world-events roadmap item is finished.** - *2026-12-05 04:54 (UTC+0)*
 
 Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
-
----
-
-**Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol und...** - *2026-12-05 04:46 (UTC+0)*
-
-Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol under attack! Go provide backup!' The bandits who jumped them are already down at their feet.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -80,7 +80,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 143 roadmap items done) - last update 2026-12-05 05:22 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 143 roadmap items done) - last update 2026-12-05 05:30 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

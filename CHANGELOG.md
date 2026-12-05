@@ -2,6 +2,25 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 05:30 (UTC+0)** - Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
+  ![Another original world event is back: the Chosen Thumper. The developers disabled it 'for review' in patch 1.0.1786, so few players ever saw it.
+
+What happens: a red Chosen thumper lands near you, out in the open, and starts drilling, guarded by Chosen Shock Troopers, a Sniper, a Juggernaut and its own Heavy Thumper Turret. Your Battleframe OS calls it in with its original voiced line: 'Accord priority alert. Chosen thumper in vicinity. Recommend disrupting enemy supply chain.'
+
+Two ways to win:
+- Destroy it: 'Chosen resourcing asset destroyed. Threat extinguished.' +3,500 XP and 80-120 Crystite for everyone within 150 m.
+- Seize it: take out the turret first (while it stands: 'Defenses present on thumper. Unable to comply.'), then hold E on the thumper for 5 seconds. 'Attempting asset seizure. Please stand by...' and 'Chosen asset now in Accord hands.' You keep its haul: +3,500 XP and 180-220 Crystite.
+Leave it alone for 5 minutes and it finishes and flies off ('Chosen thumper escape detected... colorful language returned. Displeasure suspected.').
+
+It appears on your map with the game's own 'Chosen Thumper' marker, comes every 25-40 minutes when you are out in the open, and counts toward 'Legend of the Accord'.
+
+The wiki has no page for this event, so the whole flow is rebuilt from its 17 voiced lines in the game data.
+
+Screenshots: the Chosen Thumper with its guards (the first with my own battleframe in front), and the payout after seizing it.
+
+Not in yet: the turret does not shoot back (our turrets only target creatures so far), and there is no take-off jet effect.](images/progress/2026-12-05_053055_1.jpg)
+
 - **2026-12-05 05:22 (UTC+0)** - Started: SIN: SIN uplink towers, SIN imprints (collectibles), SIN cards (604 templates) Started 2026-12-05: outpost sieges at Broken Shores, Northern Shores and Nutretic Processing (the out...
 
   ![New world event: the Chosen besiege Accord outposts.
