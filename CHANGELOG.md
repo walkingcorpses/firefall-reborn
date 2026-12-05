@@ -2,6 +2,16 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 07:13 (UTC+0)** - New wandering encounters from the original game: Super Bugs. In the original, a player out in Coral Forest would hear a loud rumbling and get a map marker to something that looked normal - until it was not. Two of the three kinds are back:
+- Every 25-40 minutes while you are out in the open, a "Seismic Activity Detected" marker appears 40-60 m away (the game's own marker for it).
+- Aranha nest: shoot the nest open and Kalidor the Giant comes out, a named Giant Aranha who keeps calling small Aranha to help him.
+- Culex hive: walk up to it and three waves of Culex pour out; kill them all and Akreatrix the Untame, a huge Culex with a ranged stinger, comes for you.
+- Kill the boss: everyone within 150 m gets 2,500 XP and 60-100 Crystite, plus the boss's own loot. Wandering encounters paid less than world events in the original, so these do too.
+- The third kind (a resource deposit hiding Vomica the Noxious, a Sandshark) works, but it stays out of the rotation for now: every Sandshark model in the game renders untextured grey (spotted while testing). That is on the roadmap to fix.
+Tested in the live client: all three kinds, from the marker to the boss kill and the payout.
+
+  ![New wandering encounters: Super Bugs (Kalidor the Giant, Akreatrix the Untame)](images/progress/2026-12-05_071306_1.jpg)
+
 - **2026-12-05 06:54 (UTC+0)** - New world event from the original game: the Bandit Cache. In the original game (patch 0.7.1725) a small bandit encampment could appear near you out in New Eden: a fire, awnings, supply crates and a few watchmen. Now it is back:
 - Every 20-35 minutes, while you are out in the open, a bandit camp sets up 40-60 m away and shows on your map as "Bandit Cache".
 - The camp is the real one: its layout is copied piece by piece from a camp seen in a 2016 recording of the live game - seven bandit caches, two shelters, torches, a campfire, barricades and the automated callbox, each at its recorded spot and facing.

@@ -34,11 +34,23 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_071306_1.jpg"><img src="images/progress/2026-12-05_071306_1.jpg" width="49%" alt="New wandering encounters: Super Bugs (Kalidor the Giant, Akreatrix the Untame)"></a>
   <a href="images/progress/2026-12-05_065412_1.jpg"><img src="images/progress/2026-12-05_065412_1.jpg" width="49%" alt="New world event: the Bandit Cache"></a>
   <a href="images/progress/2026-12-05_062931_1.jpg"><img src="images/progress/2026-12-05_062931_1.jpg" width="49%" alt="Enemy AI: real combat movement, no more endless side-stepping"></a>
   <a href="images/progress/2026-12-05_054312_1.jpg"><img src="images/progress/2026-12-05_054312_1.jpg" width="49%" alt="Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you Two follow-ups to the Chosen Thumper event: 1."></a>
-  <a href="images/progress/2026-12-05_053055_1.jpg"><img src="images/progress/2026-12-05_053055_1.jpg" width="49%" alt="Another original world event is back: the Chosen Thumper."></a>
 </p>
+
+**New wandering encounters: Super Bugs (Kalidor the Giant, Akreatrix the Untame)** - *2026-12-05 07:13 (UTC+0)*
+
+New wandering encounters from the original game: Super Bugs. In the original, a player out in Coral Forest would hear a loud rumbling and get a map marker to something that looked normal - until it was not. Two of the three kinds are back:
+- Every 25-40 minutes while you are out in the open, a "Seismic Activity Detected" marker appears 40-60 m away (the game's own marker for it).
+- Aranha nest: shoot the nest open and Kalidor the Giant comes out, a named Giant Aranha who keeps calling small Aranha to help him.
+- Culex hive: walk up to it and three waves of Culex pour out; kill them all and Akreatrix the Untame, a huge Culex with a ranged stinger, comes for you.
+- Kill the boss: everyone within 150 m gets 2,500 XP and 60-100 Crystite, plus the boss's own loot. Wandering encounters paid less than world events in the original, so these do too.
+- The third kind (a resource deposit hiding Vomica the Noxious, a Sandshark) works, but it stays out of the rotation for now: every Sandshark model in the game renders untextured grey (spotted while testing). That is on the roadmap to fix.
+Tested in the live client: all three kinds, from the marker to the boss kill and the payout.
+
+---
 
 **New world event: the Bandit Cache** - *2026-12-05 06:54 (UTC+0)*
 
@@ -81,12 +93,6 @@ Two follow-ups to the Chosen Thumper event:
 2. Bug fix: the Chosen Juggernaut (Strike Teams, outpost sieges, Chosen Thumpers) could kill a full-health level-40 battleframe in one hit: 480,392 damage. Its gatling's 110-round burst was counted as 110 shotgun pellets landing at once. It is the only weapon in the game data built that way. It now hits for one round at a time: about 4,400 per shot at level 40.
 
 Screenshot: my test frame, downed in the open in front of the Chosen Thumper by its guards and turret. Fighting it standing still without cover is not recommended.
-
----
-
-**Another original world event is back: the Chosen Thumper.** - *2026-12-05 05:30 (UTC+0)*
-
-Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -106,7 +112,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 143 roadmap items done) - last update 2026-12-05 06:54 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 144 roadmap items done) - last update 2026-12-05 07:13 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
@@ -115,7 +121,7 @@ Newer screenshots are added here as the project moves along; the full history is
 | Phase 2 - Steam: achievements, friends, invites | `███████████░` 92% | 10/12 |
 | Phase 3 - The game itself (server side, from the game's own data) | `██████░░░░░░` 48% | 9/41 |
 | Phase 4 - Single player vs multiplayer | `█░░░░░░░░░░░` 7% | 0/7 |
-| Phase 5 - Polish and what the deep search found missing | `██░░░░░░░░░░` 18% | 1/11 |
+| Phase 5 - Polish and what the deep search found missing | `██░░░░░░░░░░` 17% | 1/12 |
 | Phase 6 - Modernisation: make it look and feel like it was made today | `░░░░░░░░░░░░` 0% | 0/33 |
 | Phase 7 - Our own server (replace PIN) - decided 2026-10-20 (DONE) | `████████████` 100% | 10/10 |
 | Phase 8 - Dedicated servers and a server browser (owner 2026-10-29) | `░░░░░░░░░░░░` 0% | 0/12 |

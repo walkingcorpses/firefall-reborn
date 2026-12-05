@@ -240,6 +240,9 @@ are recreated **however we see fit**. They do not have to match the original; th
       the flat map's fade mask and tiles are fine, the map's own terrain picture comes out black; notes in the work log
       and branch `map-wip` (recorded melding perimeters + outposts replayed on join, did not fix it alone)
 - [~] Chat, squads, **armies (guilds)**, friends list, emotes, social
+- [ ] **Sandsharks render untextured grey** (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+      81337 Toxic Sandshark / Vomica, 96477 Nightmare Toxic Sandshark); same warpaint palettes as creatures that render fine,
+      so the textures themselves look missing. Super Bugs (Sandshark) is out of the event rotation until this is solved
 - [ ] Spectator/replay (the client supports NSR replays), screenshots/photo mode
 - [ ] Settings UI for Reborn (difficulty, mode, world name, invite policy)
 - [ ] Controller support check, key rebinding, accessibility
@@ -413,6 +416,13 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-05 07:13 (UTC+0): New wandering encounters from the original game: Super Bugs. In the original, a player out in Coral Forest would hear a loud rumbling and get a map marker to something that looked normal - until it was not. Two of the three kinds are back:
+- Every 25-40 minutes while you are out in the open, a "Seismic Activity Detected" marker appears 40-60 m away (the game's own marker for it).
+- Aranha nest: shoot the nest open and Kalidor the Giant comes out, a named Giant Aranha who keeps calling small Aranha to help him.
+- Culex hive: walk up to it and three waves of Culex pour out; kill them all and Akreatrix the Untame, a huge Culex with a ranged stinger, comes for you.
+- Kill the boss: everyone within 150 m gets 2,500 XP and 60-100 Crystite, plus the boss's own loot. Wandering encounters paid less than world events in the original, so these do too.
+- The third kind (a resource deposit hiding Vomica the Noxious, a Sandshark) works, but it stays out of the rotation for now: every Sandshark model in the game renders untextured grey (spotted while testing). That is on the roadmap to fix.
+Tested in the live client: all three kinds, from the marker to the boss kill and the payout.
 - 2026-12-05 06:54 (UTC+0): New world event from the original game: the Bandit Cache. In the original game (patch 0.7.1725) a small bandit encampment could appear near you out in New Eden: a fire, awnings, supply crates and a few watchmen. Now it is back:
 - Every 20-35 minutes, while you are out in the open, a bandit camp sets up 40-60 m away and shows on your map as "Bandit Cache".
 - The camp is the real one: its layout is copied piece by piece from a camp seen in a 2016 recording of the live game - seven bandit caches, two shelters, torches, a campfire, barricades and the automated callbox, each at its recorded spot and facing.
