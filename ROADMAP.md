@@ -196,7 +196,7 @@ pc <typeId>` or `\horde <typeId> [count [radius]]` (type 528 = Melded Aranha) wa
 - [ ] **SIN**: SIN uplink towers, SIN imprints (collectibles), SIN cards (604 templates)
 
 ### 3G - Dynamic world
-- [~] World events: thumper attacks, **Chosen drop pods**, crashed thumpers, **Melding tornadoes**, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers 326 land 30-60 m from a player every 12-20 min outside hubs; players can now shoot enemy objects; the pod's killshot pays 150 XP + Crystite as the wiki says; `!droppod`). _(started 2026-12-04 18:01 (UTC+0))_
+- [~] World events: thumper attacks, **Chosen drop pods**, crashed thumpers, **Melding tornadoes**, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers 326 land 30-60 m from a player every 12-20 min outside hubs; players can now shoot enemy objects; the pod's killshot pays 150 XP + Crystite as the wiki says; `!droppod`). Done 2026-12-05: Chosen Strike Teams (wiki mix: 3 Shock Troopers 326, Juggernaut 2066, Sniper 281, Engineer 2157 turn up 60-80 m from a player every 25-40 min outside hubs; beating the whole team pays everyone within 150 m 3,500 XP + ~200 Crystite, the wiki's stage-2 reward; unbeaten teams withdraw after 10 min; `!striketeam`). _(started 2026-12-05 02:30 (UTC+0))_
 - [ ] Event director that spawns encounters on a timer and by player count ("Legend of the Accord" - 100 events)
 - [ ] Reputation with the 50 factions; faction relations drive who attacks whom
 - [~] **Content achievements** (moved here from Phase 2 on 2026-11-26: the achievement system is done, these unlock once the _(started 2026-11-26 06:25 (UTC+0))_
@@ -412,6 +412,7 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-05 02:30 (UTC+0): Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 - 2026-12-04 18:01 (UTC+0): Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 - 2026-12-04 17:43 (UTC+0): Started: Vendors, quartermasters, the Red Bean Store and other shops (RB is earned in game, see "Store and premium currency")
 - 2026-12-04 17:32 (UTC+0): Started: Vendors, quartermasters, the Red Bean Store and other shops (RB is earned in game, see "Store and premium currency")

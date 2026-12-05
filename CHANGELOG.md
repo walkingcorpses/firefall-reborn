@@ -2,6 +2,23 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 02:30 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
+  ![Chosen Strike Teams are in. The archived wiki describes them as larger groups of Chosen coming out of the Melding or by drop pod to take over watchtowers, outposts and hubs: mostly Shock Troopers and Juggernauts, with some Snipers and Engineers, never a Siegebreaker. That is the mix we use, with the game's own monsters: 3 Chosen Shock Troopers, a Chosen Juggernaut, a Chosen Sniper and a Chosen Engineer.
+
+How it works:
+- When you are out in the open (not within 150 m of a hub), a strike team turns up 60-80 m away every 25-40 minutes. Chat tells you how far and in which direction ("Chosen strike team spotted 70 m to the north-west").
+- Beat the whole team and everyone within 150 m gets the wiki's stage-2 reward: 3,500 XP and about 200 Crystite (180-220), plus the daily event Red Beans. It counts toward Legend of the Accord (100 world events).
+- A team nobody beats withdraws after 10 minutes.
+
+Tested in game: the team spawned with the right monsters, the Juggernaut went down last and the payout came through on screen (+3500 XP Objective Reward, +198 Crystite, +30 Red Beans).
+
+Bug fix found while testing: ten advanced battleframes (frame ids 76331-76338, 76132 and 76133) started with NO weapons and no abilities. Their first starting loadout in the game data only holds gear slots; the server now takes the frame's first armed loadout and fills the gear from the old one. The starter Assault frame is unchanged.
+
+Not covered yet: the original director sent teams marching on the nearest watchtower or hub; ours stand where they land until the event director (next on the list) gives NPCs a place to walk to. Chosen still have full level-scaled health (a level-40 Juggernaut has about 546,000 HP), the same balance gap as the camps.
+
+Next: Crashed LGVs (Data-Worm defence or self-destruct loot) and Melding Tornadoes. Release date still TBA, nothing to download yet.](images/progress/2026-12-05_023030_1.jpg)
+
 - **2026-12-04 18:01 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 
 - **2026-12-04 17:43 (UTC+0)** - Started: Vendors, quartermasters, the Red Bean Store and other shops (RB is earned in game, see "Store and premium currency")
