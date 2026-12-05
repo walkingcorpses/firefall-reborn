@@ -2,6 +2,19 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 06:54 (UTC+0)** - New world event from the original game: the Bandit Cache. In the original game (patch 0.7.1725) a small bandit encampment could appear near you out in New Eden: a fire, awnings, supply crates and a few watchmen. Now it is back:
+- Every 20-35 minutes, while you are out in the open, a bandit camp sets up 40-60 m away and shows on your map as "Bandit Cache".
+- The camp is the real one: its layout is copied piece by piece from a camp seen in a 2016 recording of the live game - seven bandit caches, two shelters, torches, a campfire, barricades and the automated callbox, each at its recorded spot and facing.
+- The bandits are the gang seen around that camp: Black Hills Bandits, Shotgunners and Hounds.
+- Walk within 30 m and the watchmen set off the callbox: three waves of bandits come in, 20 seconds apart, then the Black Hills Leader arrives.
+- Kill the leader: everyone within 150 m gets 3,500 XP, and his datapad unlocks the caches.
+- Open each cache with E: 15-30 Crystite each, and a 1 in 4 chance of an Explosive Device.
+- The camp packs up 5 minutes after the leader falls, or after 15 minutes if nobody comes.
+Tested in the live client: camp placed, callbox triggered, all three waves and the leader arrived, the leader's death paid out and the caches opened.
+Not yet: the bandits do not teleport in with an effect, and the datapad is not a pickup (killing the leader unlocks the caches).
+
+  ![New world event: the Bandit Cache](images/progress/2026-12-05_065412_1.jpg)
+
 - **2026-12-05 06:29 (UTC+0)** - Enemy AI no longer just side-steps left and right while shooting you. Reported by a player: in a fight, enemies ran to about 12 m and then strafed side to side forever. Every enemy type was checked against what survives of the game's own behaviour data (archetype names and tuning: combat distance, distance jitter, walk-in-combat, strafe chance, leash distance, wander distance), and movement is now per type:
 - Soldiers (Chosen troopers, bandits, Accord, Ophanim...): pick a firing spot at their own combat distance (20-30 m by their data) on a flank of you, with a clear line of fire, run there (walk the last few metres), hold it for 3-6 seconds firing bursts, then move to a new spot. Get too close and they back off.
 - Move-then-fire enemies (e.g. Vile Carcass): advance, stop, and only shoot while standing; they hold a spot 2.5-4.5 s.

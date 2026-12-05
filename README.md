@@ -34,11 +34,26 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_065412_1.jpg"><img src="images/progress/2026-12-05_065412_1.jpg" width="49%" alt="New world event: the Bandit Cache"></a>
   <a href="images/progress/2026-12-05_062931_1.jpg"><img src="images/progress/2026-12-05_062931_1.jpg" width="49%" alt="Enemy AI: real combat movement, no more endless side-stepping"></a>
   <a href="images/progress/2026-12-05_054312_1.jpg"><img src="images/progress/2026-12-05_054312_1.jpg" width="49%" alt="Fixes: enemy turrets shoot back, and the Chosen Juggernaut no longer one-shots you Two follow-ups to the Chosen Thumper event: 1."></a>
   <a href="images/progress/2026-12-05_053055_1.jpg"><img src="images/progress/2026-12-05_053055_1.jpg" width="49%" alt="Another original world event is back: the Chosen Thumper."></a>
-  <a href="images/progress/2026-12-05_052227_1.jpg"><img src="images/progress/2026-12-05_052227_1.jpg" width="49%" alt="New world event: the Chosen besiege Accord outposts."></a>
 </p>
+
+**New world event: the Bandit Cache** - *2026-12-05 06:54 (UTC+0)*
+
+New world event from the original game: the Bandit Cache. In the original game (patch 0.7.1725) a small bandit encampment could appear near you out in New Eden: a fire, awnings, supply crates and a few watchmen. Now it is back:
+- Every 20-35 minutes, while you are out in the open, a bandit camp sets up 40-60 m away and shows on your map as "Bandit Cache".
+- The camp is the real one: its layout is copied piece by piece from a camp seen in a 2016 recording of the live game - seven bandit caches, two shelters, torches, a campfire, barricades and the automated callbox, each at its recorded spot and facing.
+- The bandits are the gang seen around that camp: Black Hills Bandits, Shotgunners and Hounds.
+- Walk within 30 m and the watchmen set off the callbox: three waves of bandits come in, 20 seconds apart, then the Black Hills Leader arrives.
+- Kill the leader: everyone within 150 m gets 3,500 XP, and his datapad unlocks the caches.
+- Open each cache with E: 15-30 Crystite each, and a 1 in 4 chance of an Explosive Device.
+- The camp packs up 5 minutes after the leader falls, or after 15 minutes if nobody comes.
+Tested in the live client: camp placed, callbox triggered, all three waves and the leader arrived, the leader's death paid out and the caches opened.
+Not yet: the bandits do not teleport in with an effect, and the datapad is not a pickup (killing the leader unlocks the caches).
+
+---
 
 **Enemy AI: real combat movement, no more endless side-stepping** - *2026-12-05 06:29 (UTC+0)*
 
@@ -72,12 +87,6 @@ Screenshot: my test frame, downed in the open in front of the Chosen Thumper by 
 **Another original world event is back: the Chosen Thumper.** - *2026-12-05 05:30 (UTC+0)*
 
 Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
-
----
-
-**New world event: the Chosen besiege Accord outposts.** - *2026-12-05 05:22 (UTC+0)*
-
-Started: SIN: SIN uplink towers, SIN imprints (collectibles), SIN cards (604 templates) Started 2026-12-05: outpost sieges at Broken Shores, Northern Shores and Nutretic Processing (the out...
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -97,7 +106,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 143 roadmap items done) - last update 2026-12-05 06:29 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 143 roadmap items done) - last update 2026-12-05 06:54 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
