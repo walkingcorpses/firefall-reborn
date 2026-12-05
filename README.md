@@ -34,11 +34,22 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_074037_1.jpg"><img src="images/progress/2026-12-05_074037_1.jpg" width="49%" alt="New wandering encounter: the Wounded Bandit (and Big Brother)"></a>
   <a href="images/progress/2026-12-05_073214_1.jpg"><img src="images/progress/2026-12-05_073214_1.jpg" width="49%" alt="New wandering encounter: the Distress Beacon"></a>
   <a href="images/progress/2026-12-05_071306_1.jpg"><img src="images/progress/2026-12-05_071306_1.jpg" width="49%" alt="New wandering encounters: Super Bugs (Kalidor the Giant, Akreatrix the Untame)"></a>
   <a href="images/progress/2026-12-05_065412_1.jpg"><img src="images/progress/2026-12-05_065412_1.jpg" width="49%" alt="New world event: the Bandit Cache"></a>
-  <a href="images/progress/2026-12-05_062931_1.jpg"><img src="images/progress/2026-12-05_062931_1.jpg" width="49%" alt="Enemy AI: real combat movement, no more endless side-stepping"></a>
 </p>
+
+**New wandering encounter: the Wounded Bandit (and Big Brother)** - *2026-12-05 07:40 (UTC+0)*
+
+New wandering encounter from the original game: the Wounded Bandit. In the original, you'd come across a bandit calling for help - and it was a setup.
+- Every 25-40 minutes while you are out in the open, someone calls for help 30-50 m away (chat tells you how far and which way).
+- Get close and the wounded bandit begs for medical supplies; there are some 20-30 m away.
+- Bring them back to him: he shields himself and calls Big Brother, who teleports in with a shotgun and homing missiles.
+- Kill Big Brother: everyone within 150 m gets 1,500 XP. The bandit panics and gives up the location of his stolen supplies (a crate worth 40-70 Crystite, marked on the map) - unless he lied, which he does about one time in four, just like the original. After that, his life is yours.
+Tested in the live client: from the call for help to the crate.
+
+---
 
 **New wandering encounter: the Distress Beacon** - *2026-12-05 07:32 (UTC+0)*
 
@@ -76,21 +87,6 @@ New world event from the original game: the Bandit Cache. In the original game (
 - The camp packs up 5 minutes after the leader falls, or after 15 minutes if nobody comes.
 Tested in the live client: camp placed, callbox triggered, all three waves and the leader arrived, the leader's death paid out and the caches opened.
 Not yet: the bandits do not teleport in with an effect, and the datapad is not a pickup (killing the leader unlocks the caches).
-
----
-
-**Enemy AI: real combat movement, no more endless side-stepping** - *2026-12-05 06:29 (UTC+0)*
-
-Enemy AI no longer just side-steps left and right while shooting you. Reported by a player: in a fight, enemies ran to about 12 m and then strafed side to side forever. Every enemy type was checked against what survives of the game's own behaviour data (archetype names and tuning: combat distance, distance jitter, walk-in-combat, strafe chance, leash distance, wander distance), and movement is now per type:
-- Soldiers (Chosen troopers, bandits, Accord, Ophanim...): pick a firing spot at their own combat distance (20-30 m by their data) on a flank of you, with a clear line of fire, run there (walk the last few metres), hold it for 3-6 seconds firing bursts, then move to a new spot. Get too close and they back off.
-- Move-then-fire enemies (e.g. Vile Carcass): advance, stop, and only shoot while standing; they hold a spot 2.5-4.5 s.
-- Snipers: stay back at range, hold a spot 8-14 s, and only fire standing still.
-- Stationary types stay put; only the monsters whose data says they strafe still side-step.
-- Melee creatures: run in and bite; fixed one that kept running on the spot when it reached you.
-- Leash: enemies give up the chase when you are too far from where they spawned (their data, else 60 m plus their sight range) and walk back home.
-- Out of combat, creatures and enemies now wander a little around their spawn instead of standing frozen.
-Tested in the live client with troopers, a sniper, a Juggernaut, a bandit, a Vile Carcass and an Aranha, measuring each one's distance and movement every second.
-Not yet: cover, dive rolls/jukes and squad tactics (the game's behaviour trees were server-side and are lost; these come with the Phase 3 AI behaviours item).
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -110,7 +106,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 144 roadmap items done) - last update 2026-12-05 07:32 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 144 roadmap items done) - last update 2026-12-05 07:40 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

@@ -1,5 +1,11 @@
 [
  {
+  "file": "images/progress/2026-12-05_074037_1.jpg",
+  "caption": "New wandering encounter: the Wounded Bandit (and Big Brother)",
+  "text": "New wandering encounter from the original game: the Wounded Bandit. In the original, you'd come across a bandit calling for help - and it was a setup.\n- Every 25-40 minutes while you are out in the open, someone calls for help 30-50 m away (chat tells you how far and which way).\n- Get close and the wounded bandit begs for medical supplies; there are some 20-30 m away.\n- Bring them back to him: he shields himself and calls Big Brother, who teleports in with a shotgun and homing missiles.\n- Kill Big Brother: everyone within 150 m gets 1,500 XP. The bandit panics and gives up the location of his stolen supplies (a crate worth 40-70 Crystite, marked on the map) - unless he lied, which he does about one time in four, just like the original. After that, his life is yours.\nTested in the live client: from the call for help to the crate.",
+  "when": "2026-12-05 07:40 (UTC+0)"
+ },
+ {
   "file": "images/progress/2026-12-05_073214_1.jpg",
   "caption": "New wandering encounter: the Distress Beacon",
   "text": "New wandering encounter from the original game: the Distress Beacon. In the original, a player out in Coral Forest would find an Accord supply crate with a distress beacon on it - and it was a trap.\n- Every 20-35 minutes while you are out in the open, an \"Accord Distress Beacon\" marker appears 30-50 m away (the game's own marker), at an Accord supply crate with its yellow beacon lights.\n- Use the crate: it throws you into the air and bandits break out and run off with the supplies.\n- After a few seconds they turn and fight. Each bandit you kill drops a Stolen Supplies crate (the marker changes to \"Stolen Supplies\") worth 20-35 Crystite.\n- Get all the supplies back: everyone within 150 m gets 1,500 XP.\n- Not yet: the short stun after the launch (the original also disabled you for a moment).\nTested in the live client: from the marker to the last crate and the payout.",
