@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-05_025850_1.jpg"><img src="images/progress/2026-12-05_025850_1.jpg" width="49%" alt="Crashed LGVs are back, built the way the archived wiki describes them and with the game&#x27;s own pieces: the Crashed LGV wreck, the Data-Wor..."></a>
   <a href="images/progress/2026-12-05_023030_1.jpg"><img src="images/progress/2026-12-05_023030_1.jpg" width="49%" alt="Chosen Strike Teams are in."></a>
   <a href="images/progress/2026-11-26_072850_1.jpg"><img src="images/progress/2026-11-26_072850_1.jpg" width="49%" alt="Four more real missions from the game&#x27;s data, with their real names in the mission tracker and their objectives where the data puts them:..."></a>
   <a href="images/progress/2026-11-26_072005_1.jpg"><img src="images/progress/2026-11-26_072005_1.jpg" width="49%" alt="The first of the game&#x27;s own missions are back - not stand-ins, the real ones from the game&#x27;s data, with their real names in the game&#x27;s ow..."></a>
-  <a href="images/progress/2026-11-26_070409_1.jpg"><img src="images/progress/2026-11-26_070409_1.jpg" width="49%" alt="Three more Copacabana NPCs give missions now - 18 missions from 7 quest givers in all."></a>
 </p>
+
+**Crashed LGVs are back, built the way the archived wiki describes them and with the game's own pieces: the Crashed LGV wreck, the Data-Wor...** - *2026-12-05 02:58 (UTC+0)*
+
+Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
+---
 
 **Chosen Strike Teams are in.** - *2026-12-05 02:30 (UTC+0)*
 
@@ -55,12 +61,6 @@ Four more real missions
 **The first of the game's own missions are back - not stand-ins, the real ones from the game's data, with their real names in the game's ow...** - *2026-11-26 07:20 (UTC+0)*
 
 Real missions
-
----
-
-**Three more Copacabana NPCs give missions now - 18 missions from 7 quest givers in all.** - *2026-11-26 07:04 (UTC+0)*
-
-More quest givers
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -80,7 +80,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 40%** (45 of 143 roadmap items done) - last update 2026-12-05 02:30 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 40%** (45 of 143 roadmap items done) - last update 2026-12-05 02:58 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

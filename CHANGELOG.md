@@ -2,6 +2,23 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 02:58 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
+  ![Crashed LGVs are back, built the way the archived wiki describes them and with the game's own pieces: the Crashed LGV wreck, the Data-Worm, the Damaged Courier Cycle reward and Aero's original voiced lines.
+
+How it works:
+- Out in the open (not within 150 m of a hub), a crashed LGV turns up 25-45 m from you every 15-25 minutes. Aero tells you about it ("It looks like there is a stalled LGV in your vicinity") and chat gives the distance and direction. An untouched wreck is gone after 8 minutes.
+- Walk up and press E. Like the original, it goes one of two ways:
+  1. Self-destruct: it blows up after 3 seconds and drops loot: 40-120 Crystite and sometimes a Damaged Courier Cycle. No XP.
+  2. Data-Worm: Aero reads a SIN imprint on the LGV's hard drive and sends a Data-Worm. Keep it alive for 1:30. Near Copacabana Aranha come for it, elsewhere Bandit gunmen (the wiki's thugs). Aero calls out "Only one minute left" and "We're halfway there". If it survives, everyone within 60 m gets 3,500 XP and 160 Crystite (the wiki's 160 raw resources, paid as Crystite like the rest of 1.x), and sometimes a Damaged Courier Cycle. If it dies: "The data-worm's dead. You owe me a new one."
+- Both outcomes count toward Legend of the Accord and pay the daily event Red Beans.
+
+Tested in game: the wreck shows its E prompt, self-destruct paid 86 Crystite, an undefended Data-Worm was destroyed after about 70 s, and a defended one finished at exactly 1:30 with +3500 XP, +160 Crystite and a Damaged Courier Cycle.
+
+Not covered yet: the explosion does not knock you back, and the Data-Worm cannot be repaired (the wiki says it could). The wiki's other three reward parts (Damaged Cycle Plating, Drive Circuit Board, Ignition Drive System) are not in the game data. Spots and timing are ours, as the event director was server data.
+
+Next: Melding Tornadoes. Release date still TBA, nothing to download yet.](images/progress/2026-12-05_025850_1.jpg)
+
 - **2026-12-05 02:30 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 
   ![Chosen Strike Teams are in. The archived wiki describes them as larger groups of Chosen coming out of the Melding or by drop pod to take over watchtowers, outposts and hubs: mostly Shock Troopers and Juggernauts, with some Snipers and Engineers, never a Siegebreaker. That is the mix we use, with the game's own monsters: 3 Chosen Shock Troopers, a Chosen Juggernaut, a Chosen Sniper and a Chosen Engineer.
