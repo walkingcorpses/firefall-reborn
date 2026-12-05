@@ -2,6 +2,18 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 05:05 (UTC+0)** - Done: Event director that spawns encounters on a timer and by player count ("Legend of the Accord" - 100 events) Built 2026-12-05: every world event runs on its own per-player timer (mor...
+
+  ![The event director is in. Running world events now appear on your map and minimap, the way SIN towers showed them in the original game.
+
+What you see: every event within 600 m of you gets its own icon, using the game's original marker types: Chosen Drop Pod, Chosen Strike Team, Crashed LGV, Melding Tornado (the icon follows it as it drifts), Crossfire and Crashed Thumper. Up to 15 at once, nearest first; icons go away when an event ends. Like the original, they are map and minimap icons, not HUD waypoints, so your screen does not fill up with arrows.
+
+Under the hood: the client needs each marker tied to an encounter id, or it silently ignores it. Found by testing: markers without ids showed nothing at all. With ids and the original titles they appear straight away. The second screenshot is a test where I forced the drop-pod type that also shows a HUD waypoint ('Chosen Drop Pod 63m / 43m'), to prove the markers reach the client.
+
+How events spawn ('on a timer and by player count'): every world event runs on its own timer for each player out in the open (never in hubs), so more players means more events. Tornado shard and core health, and the payouts, scale with the players nearby. Every finished event counts toward 'Legend of the Accord' (100 world events).
+
+Not in yet: tying marker range to the SIN tower you are linked to (flat 600 m for now; comes with the SIN uplink towers), and the event-tracker panel on the side of the screen for events you are standing in.](images/progress/2026-12-05_050511_1.jpg)
+
 - **2026-12-05 04:54 (UTC+0)** - Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 
   ![The world-events roadmap item is finished. The last piece is Chosen thumper attacks.
