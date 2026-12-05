@@ -2,6 +2,24 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 03:51 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
+  ![Melding Tornadoes now roam New Eden again. Firefall's original tornado was still in the game files, but it showed up invisible when spawned. We traced why: the funnel is a separate effect that the old servers kept switching on. With that effect restored, the real swirling purple tornado, with its darkened sky, is back over the jungle.
+
+How it works:
+- About every 45-75 minutes a tornado forms 150-250 m from a player who is out in the open (never in a hub). Only one tornado per zone at a time. It drifts slowly around where it formed.
+- 4 Melding Shards orbit it. They are shielded and only one can be hurt at a time. The open shard changes every 6 seconds, so keep switching targets.
+- 2 smaller shards float high above the funnel. They are optional and pay big XP.
+- Every destroyed shard drops Melding Core Resources (shoot them for Crystite) and calls in a melding horde: Melding Culex, Melding Carcass and Melded Hissers. Each shard also adds a minute to the tornado's life (10 minutes to start).
+- When all four orbiting shards are down, the Melding Tornado Core is exposed under the funnel. Destroy it to end the event.
+- Aero is back with her original voice lines: the hollow shards, the core being exposed, the tornado destabilizing.
+
+Rewards, from the original wiki: 3,500 XP per orbiting shard, 15,000 XP per upper shard, and 15,000 XP + about 400 Crystite for the core. Event red beans and a world-event count for Legend of the Accord. Everyone within 150 m of the tornado gets paid. Shard and core health grow with the number of players nearby when it forms.
+
+Tested in the real client: the tornado formed, the shields swapped, 4 shards fell for 3,500 XP each, resources paid Crystite, the core appeared, and destroying it paid out.
+
+Not in yet: the tornado's push-away wind and its own attacks, and the Melding Bubble / Tornado Portal that followed the core in some versions. Next on this roadmap item: crashed thumpers and faction skirmishes.](images/progress/2026-12-05_035133_1.jpg)
+
 - **2026-12-05 02:58 (UTC+0)** - Started: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
 
   ![Crashed LGVs are back, built the way the archived wiki describes them and with the game's own pieces: the Crashed LGV wreck, the Data-Worm, the Damaged Courier Cycle reward and Aero's original voiced lines.
