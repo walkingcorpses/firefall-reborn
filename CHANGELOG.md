@@ -2,6 +2,25 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-05 04:54 (UTC+0)** - Done: World events: thumper attacks, Chosen drop pods, crashed thumpers, Melding tornadoes, faction skirmishes Done 2026-12-04: Chosen Drop Pods (deployable 404 + 3 Chosen Shock Troopers...
+
+  ![The world-events roadmap item is finished. The last piece is Chosen thumper attacks.
+
+How it works: when you call down a thumper, about half the time the Chosen come for it. Somewhere between a quarter and 60% of the way through the dig, a Chosen drop pod slams down 12-18 m from your thumper. Aero calls 'Chosen incoming!' with her original voice line. Three Chosen Shock Troopers come out and go straight for the thumper; from grade II thumpers up, a Sniper joins them. The pod is the game's own: its landing ability is literally named 'Chosen Thumper Attack Drop Pod Launch'. Kill the troopers before they wreck your haul, and shoot the pod down for the usual drop-pod killshot: 150 XP + Crystite.
+
+Tested in the real client on an open Coral Forest beach: the thumper landed, the pod and three troopers dropped beside it 3 seconds in, Aero's warning played, the troopers went down, and the pod's killshot paid 150 XP.
+
+The full world-events set now in Reborn, all built from the game's own data and the original wiki:
+- Chosen Drop Pods
+- Chosen Strike Teams
+- Crashed Thumpers
+- Crashed LGVs (self-destruct loot or the Data-Worm defence)
+- Melding Tornadoes (the real funnel, shielded shards, the core)
+- Crossfire faction skirmishes (Accord squads under attack, Chosen vs Bandits/Ophanim)
+- Chosen thumper attacks
+
+Not in yet: the pod's landing animation and crush damage, map markers for events, and a director that ties them to watchtowers and outposts. Chosen watchtower sieges and the event director are next candidates.](images/progress/2026-12-05_045410_1.jpg)
+
 - **2026-12-05 04:46 (UTC+0)** - Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol under attack! Go provide backup!' The bandits who jumped them are already down at their feet.
 
   ![Crossfire, seen properly: an Accord squad holding out on a Coral Forest beach while the Convoy Driver radios 'That's an Accord patrol under attack! Go provide backup!' The bandits who jumped them are already down at their feet.](images/progress/2026-12-05_044652_1.jpg)
