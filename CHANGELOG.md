@@ -2,6 +2,26 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-07 23:57 (UTC+0)** - Town terminals and stations now show their holograms and lights, like on the live servers.
+
+What changed: until now every terminal in town stood there dark. The original server kept a set of status effects on each of them (power on, the floating hologram icon, glowing lines, idle animation) and the game client draws those by itself once the server sends them. Our server sent none. Now it sends the same effects the live server did, taken from the 2016 gameplay recording: 56 kinds of objects.
+
+Checked in game: Battleframe Garage (wrench hologram), Battleframe Station, Marketplace Terminal, Molecular Printer, Army Terminal, New You, LGV Rental Terminal and Accord Terminal all light up. Glider Pads still launch you once per step, as before.
+
+Also checked: the Starter Packs kiosks. Their advert screen (Red Bean Packs) works at all the real kiosks in Copacabana; it is part of the map itself. Nothing to fix there.
+
+Not covered yet: objects that were not in the 2016 recording get no effects (we do not invent them). Effects that only ran for a few seconds in the recording (a Teleportal in use) are left out on purpose. The Codex stand still draws nothing. Ore deposits, bandit camp barricades and pickups got their recorded effects too but have not been looked at one by one yet.
+
+Next: the rest of the texture check (parked vehicles near the Accord building, HD texture pack compared with the original files).
+
+  ![Town terminals light up: holograms and screens are back](images/progress/2026-12-07_235749_1.jpg)
+
+  ![Town terminals light up: holograms and screens are back](images/progress/2026-12-07_235749_2.jpg)
+
+  ![Town terminals light up: holograms and screens are back](images/progress/2026-12-07_235749_3.jpg)
+
+  ![Town terminals light up: holograms and screens are back](images/progress/2026-12-07_235749_4.jpg)
+
 - **2026-12-07 05:59 (UTC+0)** - Sandsharks have their colours back. They drew as a pale grey shell; now they are dark green with bright green fins. Their textures are a grey base that the game tints with the creature's own colours, but the sandshark's record pointed at the player-armour material, which does not apply creature colours; the installer's database patch now points it at the normal creature material. The texture and colours are the game's own. No picture of a live-game sandshark to compare with.
 
   ![Sandsharks have their colours back. They drew as a pale grey shell; now they are dark green with bright green fins (before / after in the picture: Vomica the Noxious). The cause: sandshark textures are a grey base that the game tints with the creature's own colours (greens for sandsharks), but the sandshark's record in the game database pointed at the player-armour material, which does not apply creature colours. Our installer's database patch now points it at the normal creature material, the one about 320 other creature models use. The texture and the colours are the game's own, nothing was repainted. We have no recording or picture of a sandshark from the live game, so if you remember them looking different, or have old screenshots or video, please share. Release TBA, nothing to download yet.](images/progress/2026-12-07_055943_1.jpg)

@@ -431,6 +431,17 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-07 23:57 (UTC+0): Town terminals and stations now show their holograms and lights, like on the live servers.
+
+What changed: until now every terminal in town stood there dark. The original server kept a set of status effects on each of them (power on, the floating hologram icon, glowing lines, idle animation) and the game client draws those by itself once the server sends them. Our server sent none. Now it sends the same effects the live server did, taken from the 2016 gameplay recording: 56 kinds of objects.
+
+Checked in game: Battleframe Garage (wrench hologram), Battleframe Station, Marketplace Terminal, Molecular Printer, Army Terminal, New You, LGV Rental Terminal and Accord Terminal all light up. Glider Pads still launch you once per step, as before.
+
+Also checked: the Starter Packs kiosks. Their advert screen (Red Bean Packs) works at all the real kiosks in Copacabana; it is part of the map itself. Nothing to fix there.
+
+Not covered yet: objects that were not in the 2016 recording get no effects (we do not invent them). Effects that only ran for a few seconds in the recording (a Teleportal in use) are left out on purpose. The Codex stand still draws nothing. Ore deposits, bandit camp barricades and pickups got their recorded effects too but have not been looked at one by one yet.
+
+Next: the rest of the texture check (parked vehicles near the Accord building, HD texture pack compared with the original files).
 - 2026-12-07 05:59 (UTC+0): Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
 - 2026-12-07 05:45 (UTC+0): Started: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
 - 2026-12-07 05:42 (UTC+0): Sandsharks back in Super Bugs (paint now matches the live server; the grey look is NOT fixed): Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis

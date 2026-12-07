@@ -34,21 +34,25 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
-  <a href="images/progress/2026-12-07_055943_2.jpg"><img src="images/progress/2026-12-07_055943_2.jpg" width="49%" alt="Sandsharks have their colours back."></a>
-  <a href="images/progress/2026-12-07_055943_1.jpg"><img src="images/progress/2026-12-07_055943_1.jpg" width="49%" alt="Sandsharks have their colours back."></a>
-  <a href="images/progress/2026-12-07_054219_2.jpg"><img src="images/progress/2026-12-07_054219_2.jpg" width="49%" alt="Sandsharks back in Super Bugs - their look is NOT fixed yet."></a>
-  <a href="images/progress/2026-12-07_054219_1.jpg"><img src="images/progress/2026-12-07_054219_1.jpg" width="49%" alt="Sandsharks back in Super Bugs - their look is NOT fixed yet."></a>
+  <a href="images/progress/2026-12-07_235749_4.jpg"><img src="images/progress/2026-12-07_235749_4.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
+  <a href="images/progress/2026-12-07_235749_3.jpg"><img src="images/progress/2026-12-07_235749_3.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
+  <a href="images/progress/2026-12-07_235749_2.jpg"><img src="images/progress/2026-12-07_235749_2.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
+  <a href="images/progress/2026-12-07_235749_1.jpg"><img src="images/progress/2026-12-07_235749_1.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
 </p>
 
-**Sandsharks have their colours back.** - *2026-12-07 05:59 (UTC+0)*
+**Town terminals light up: holograms and screens are back** - *2026-12-07 23:57 (UTC+0)*
 
-They drew as a pale grey shell; now they are dark green with bright green fins. Their textures are a grey base that the game tints with the creature's own colours, but the sandshark's record pointed at the player-armour material, which does not apply creature colours; the installer's database patch now points it at the normal creature material. The texture and colours are the game's own. No picture of a live-game sandshark to compare with.
+Town terminals and stations now show their holograms and lights, like on the live servers.
 
----
+What changed: until now every terminal in town stood there dark. The original server kept a set of status effects on each of them (power on, the floating hologram icon, glowing lines, idle animation) and the game client draws those by itself once the server sends them. Our server sent none. Now it sends the same effects the live server did, taken from the 2016 gameplay recording: 56 kinds of objects.
 
-**Sandsharks back in Super Bugs - their look is NOT fixed yet.** - *2026-12-07 05:42 (UTC+0)*
+Checked in game: Battleframe Garage (wrench hologram), Battleframe Station, Marketplace Terminal, Molecular Printer, Army Terminal, New You, LGV Rental Terminal and Accord Terminal all light up. Glider Pads still launch you once per step, as before.
 
-Vomica the Noxious is back in the Super Bugs wandering encounter. While looking into the pale grey sandsharks we found and fixed a real paint bug (creatures with separate armour/bodysuit/glow paints got colours from the wrong slots; 50 of 53 recorded NPCs now match the original servers), but the sandshark itself still looks the same pale shell, and the see-through parts the originals had are still missing. Still being worked on.
+Also checked: the Starter Packs kiosks. Their advert screen (Red Bean Packs) works at all the real kiosks in Copacabana; it is part of the map itself. Nothing to fix there.
+
+Not covered yet: objects that were not in the 2016 recording get no effects (we do not invent them). Effects that only ran for a few seconds in the recording (a Teleportal in use) are left out on purpose. The Codex stand still draws nothing. Ore deposits, bandit camp barricades and pickups got their recorded effects too but have not been looked at one by one yet.
+
+Next: the rest of the texture check (parked vehicles near the Accord building, HD texture pack compared with the original files).
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -68,7 +72,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (48 of 145 roadmap items done) - last update 2026-12-07 05:59 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (48 of 145 roadmap items done) - last update 2026-12-07 23:57 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
