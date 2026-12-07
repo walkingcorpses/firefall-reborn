@@ -34,38 +34,21 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-07_055943_2.jpg"><img src="images/progress/2026-12-07_055943_2.jpg" width="49%" alt="Sandsharks have their colours back."></a>
+  <a href="images/progress/2026-12-07_055943_1.jpg"><img src="images/progress/2026-12-07_055943_1.jpg" width="49%" alt="Sandsharks have their colours back."></a>
   <a href="images/progress/2026-12-07_054219_2.jpg"><img src="images/progress/2026-12-07_054219_2.jpg" width="49%" alt="Sandsharks back in Super Bugs - their look is NOT fixed yet."></a>
   <a href="images/progress/2026-12-07_054219_1.jpg"><img src="images/progress/2026-12-07_054219_1.jpg" width="49%" alt="Sandsharks back in Super Bugs - their look is NOT fixed yet."></a>
-  <a href="images/progress/2026-12-05_074037_1.jpg"><img src="images/progress/2026-12-05_074037_1.jpg" width="49%" alt="New wandering encounter: the Wounded Bandit (and Big Brother)"></a>
-  <a href="images/progress/2026-12-05_073214_1.jpg"><img src="images/progress/2026-12-05_073214_1.jpg" width="49%" alt="New wandering encounter: the Distress Beacon"></a>
 </p>
+
+**Sandsharks have their colours back.** - *2026-12-07 05:59 (UTC+0)*
+
+Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+
+---
 
 **Sandsharks back in Super Bugs - their look is NOT fixed yet.** - *2026-12-07 05:42 (UTC+0)*
 
 Vomica the Noxious is back in the Super Bugs wandering encounter. While looking into the pale grey sandsharks we found and fixed a real paint bug (creatures with separate armour/bodysuit/glow paints got colours from the wrong slots; 50 of 53 recorded NPCs now match the original servers), but the sandshark itself still looks the same pale shell, and the see-through parts the originals had are still missing. Still being worked on.
-
----
-
-**New wandering encounter: the Wounded Bandit (and Big Brother)** - *2026-12-05 07:40 (UTC+0)*
-
-New wandering encounter from the original game: the Wounded Bandit. In the original, you'd come across a bandit calling for help - and it was a setup.
-- Every 25-40 minutes while you are out in the open, someone calls for help 30-50 m away (chat tells you how far and which way).
-- Get close and the wounded bandit begs for medical supplies; there are some 20-30 m away.
-- Bring them back to him: he shields himself and calls Big Brother, who teleports in with a shotgun and homing missiles.
-- Kill Big Brother: everyone within 150 m gets 1,500 XP. The bandit panics and gives up the location of his stolen supplies (a crate worth 40-70 Crystite, marked on the map) - unless he lied, which he does about one time in four, just like the original. After that, his life is yours.
-Tested in the live client: from the call for help to the crate.
-
----
-
-**New wandering encounter: the Distress Beacon** - *2026-12-05 07:32 (UTC+0)*
-
-New wandering encounter from the original game: the Distress Beacon. In the original, a player out in Coral Forest would find an Accord supply crate with a distress beacon on it - and it was a trap.
-- Every 20-35 minutes while you are out in the open, an "Accord Distress Beacon" marker appears 30-50 m away (the game's own marker), at an Accord supply crate with its yellow beacon lights.
-- Use the crate: it throws you into the air and bandits break out and run off with the supplies.
-- After a few seconds they turn and fight. Each bandit you kill drops a Stolen Supplies crate (the marker changes to "Stolen Supplies") worth 20-35 Crystite.
-- Get all the supplies back: everyone within 150 m gets 1,500 XP.
-- Not yet: the short stun after the launch (the original also disabled you for a moment).
-Tested in the live client: from the marker to the last crate and the payout.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -85,7 +68,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 145 roadmap items done) - last update 2026-12-07 05:45 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (48 of 145 roadmap items done) - last update 2026-12-07 05:59 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
@@ -94,7 +77,7 @@ Newer screenshots are added here as the project moves along; the full history is
 | Phase 2 - Steam: achievements, friends, invites | `███████████░` 92% | 10/12 |
 | Phase 3 - The game itself (server side, from the game's own data) | `██████░░░░░░` 48% | 9/42 |
 | Phase 4 - Single player vs multiplayer | `█░░░░░░░░░░░` 7% | 0/7 |
-| Phase 5 - Polish and what the deep search found missing | `███░░░░░░░░░` 21% | 1/12 |
+| Phase 5 - Polish and what the deep search found missing | `███░░░░░░░░░` 25% | 2/12 |
 | Phase 6 - Modernisation: make it look and feel like it was made today | `░░░░░░░░░░░░` 0% | 0/33 |
 | Phase 7 - Our own server (replace PIN) - decided 2026-10-20 (DONE) | `████████████` 100% | 10/10 |
 | Phase 8 - Dedicated servers and a server browser (owner 2026-10-29) | `░░░░░░░░░░░░` 0% | 0/12 |
