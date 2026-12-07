@@ -1,14 +1,14 @@
 [
  {
   "file": "images/progress/2026-12-07_054219_2.jpg",
-  "caption": "Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter.",
-  "text": "Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis",
+  "caption": "Sandsharks back in Super Bugs - their look is NOT fixed yet.",
+  "text": "Sandsharks back in Super Bugs - their look is NOT fixed yet. Vomica the Noxious is back in the Super Bugs wandering encounter. While looking into the pale grey sandsharks we found and fixed a real paint bug (creatures with separate armour/bodysuit/glow paints got colours from the wrong slots; 50 of 53 recorded NPCs now match the original servers), but the sandshark itself still looks the same pale shell, and the see-through parts the originals had are still missing. Still being worked on.",
   "when": "2026-12-07 05:42 (UTC+0)"
  },
  {
   "file": "images/progress/2026-12-07_054219_1.jpg",
-  "caption": "Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter.",
-  "text": "Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis",
+  "caption": "Sandsharks back in Super Bugs - their look is NOT fixed yet.",
+  "text": "Sandsharks back in Super Bugs - their look is NOT fixed yet. Vomica the Noxious is back in the Super Bugs wandering encounter. While looking into the pale grey sandsharks we found and fixed a real paint bug (creatures with separate armour/bodysuit/glow paints got colours from the wrong slots; 50 of 53 recorded NPCs now match the original servers), but the sandshark itself still looks the same pale shell, and the see-through parts the originals had are still missing. Still being worked on.",
   "when": "2026-12-07 05:42 (UTC+0)"
  },
  {

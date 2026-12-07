@@ -34,15 +34,15 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
-  <a href="images/progress/2026-12-07_054219_2.jpg"><img src="images/progress/2026-12-07_054219_2.jpg" width="49%" alt="Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter."></a>
-  <a href="images/progress/2026-12-07_054219_1.jpg"><img src="images/progress/2026-12-07_054219_1.jpg" width="49%" alt="Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter."></a>
+  <a href="images/progress/2026-12-07_054219_2.jpg"><img src="images/progress/2026-12-07_054219_2.jpg" width="49%" alt="Sandsharks back in Super Bugs - their look is NOT fixed yet."></a>
+  <a href="images/progress/2026-12-07_054219_1.jpg"><img src="images/progress/2026-12-07_054219_1.jpg" width="49%" alt="Sandsharks back in Super Bugs - their look is NOT fixed yet."></a>
   <a href="images/progress/2026-12-05_074037_1.jpg"><img src="images/progress/2026-12-05_074037_1.jpg" width="49%" alt="New wandering encounter: the Wounded Bandit (and Big Brother)"></a>
   <a href="images/progress/2026-12-05_073214_1.jpg"><img src="images/progress/2026-12-05_073214_1.jpg" width="49%" alt="New wandering encounter: the Distress Beacon"></a>
 </p>
 
-**Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter.** - *2026-12-07 05:42 (UTC+0)*
+**Sandsharks back in Super Bugs - their look is NOT fixed yet.** - *2026-12-07 05:42 (UTC+0)*
 
-Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+Vomica the Noxious is back in the Super Bugs wandering encounter. While looking into the pale grey sandsharks we found and fixed a real paint bug (creatures with separate armour/bodysuit/glow paints got colours from the wrong slots; 50 of 53 recorded NPCs now match the original servers), but the sandshark itself still looks the same pale shell, and the see-through parts the originals had are still missing. Still being worked on.
 
 ---
 
@@ -85,7 +85,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (48 of 145 roadmap items done) - last update 2026-12-07 05:42 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 145 roadmap items done) - last update 2026-12-07 05:45 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
@@ -94,7 +94,7 @@ Newer screenshots are added here as the project moves along; the full history is
 | Phase 2 - Steam: achievements, friends, invites | `███████████░` 92% | 10/12 |
 | Phase 3 - The game itself (server side, from the game's own data) | `██████░░░░░░` 48% | 9/42 |
 | Phase 4 - Single player vs multiplayer | `█░░░░░░░░░░░` 7% | 0/7 |
-| Phase 5 - Polish and what the deep search found missing | `███░░░░░░░░░` 25% | 2/12 |
+| Phase 5 - Polish and what the deep search found missing | `███░░░░░░░░░` 21% | 1/12 |
 | Phase 6 - Modernisation: make it look and feel like it was made today | `░░░░░░░░░░░░` 0% | 0/33 |
 | Phase 7 - Our own server (replace PIN) - decided 2026-10-20 (DONE) | `████████████` 100% | 10/10 |
 | Phase 8 - Dedicated servers and a server browser (owner 2026-10-29) | `░░░░░░░░░░░░` 0% | 0/12 |

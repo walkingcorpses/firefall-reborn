@@ -2,7 +2,9 @@
 
 Newest first. Release date: TBA.
 
-- **2026-12-07 05:42 (UTC+0)** - Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+- **2026-12-07 05:45 (UTC+0)** - Started: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+
+- **2026-12-07 05:42 (UTC+0)** - Sandsharks back in Super Bugs - their look is NOT fixed yet. Vomica the Noxious is back in the Super Bugs wandering encounter. While looking into the pale grey sandsharks we found and fixed a real paint bug (creatures with separate armour/bodysuit/glow paints got colours from the wrong slots; 50 of 53 recorded NPCs now match the original servers), but the sandshark itself still looks the same pale shell, and the see-through parts the originals had are still missing. Still being worked on.
 
   ![Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter. Sandsharks were held back because they drew pale grey. Digging in showed the textures were never missing: the real cause was that our server painted creatures wrongly when they use separate armour, bodysuit and glow paints (it took colours from the wrong slots and left gaps white). We checked the new paint rule against a 2016 recording of the original servers: 50 of 53 recorded NPCs now get exactly the colours Red 5's server sent them (the old rule got 1). That fixes the paint on many creatures and NPCs, not just sandsharks. With that, the Sandshark kind of Super Bugs is back in the rotation: a Resource Deposit out in the open, break it and Vomica the Noxious comes out (poison cloud, claw swipe); kill it for 2,500 XP, Crystite and Red Beans. Tested in game start to finish. No sandshark was in the recording, so if you remember them looking different, tell us. Release TBA, nothing to download yet.](images/progress/2026-12-07_054219_1.jpg)
 

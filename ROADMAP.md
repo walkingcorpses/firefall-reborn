@@ -241,17 +241,18 @@ are recreated **however we see fit**. They do not have to match the original; th
       the flat map's fade mask and tiles are fine, the map's own terrain picture comes out black; notes in the work log
       and branch `map-wip` (recorded melding perimeters + outposts replayed on join, did not fix it alone)
 - [~] Chat, squads, **armies (guilds)**, friends list, emotes, social
-- [x] **Sandsharks render untextured grey** (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis _(done 2026-12-07 05:42 (UTC+0))_
+- [~] **Sandsharks render untextured grey** (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis _(started 2026-12-07 05:45 (UTC+0))_
       81337 Toxic Sandshark / Vomica, 96477 Nightmare Toxic Sandshark); same warpaint palettes as creatures that render fine,
       so the textures themselves look missing. Owner: the real ones "had see-through bits" - so suspect a transparent /
       refractive material or shader that does not draw (look at the chassis material/shader, not only the texture files).
-      Super Bugs (Sandshark) is out of the event rotation until this is solved.
       2026-12-07 findings: textures ARE present (vtex atlas entry 2221, `Reborn.VTex find 207399`), shader 221641 =
       the normal character shader (same as player gear, material 263550). Fixed NPC paint: split palettes now fill slots
       like the live server (CaptureDecode `npcvis` + SelfTest `--warpaint`: 50/53 recorded NPCs match). Shark still pale
       in game after the fix. Capture check: Kalidor/Culex/Skiver/Akreatrix use the same palettes and the live server sent them
       exactly the 7 colours we now send (+ the same 5 body colours); vtex tiles fine. So the shark now gets the original data
-      through the original shader; the pale shell is probably its real look. Open: owner confirms, then back into rotation
+      through the original shader. NOT FIXED: the shark still looks the same pale shell, and the owner remembers
+      see-through bits that we do not draw. Super Bugs (Sandshark) is back in the rotation meanwhile (2026-12-07).
+      Next: the see-through / refractive part of the material.
 - [ ] Spectator/replay (the client supports NSR replays), screenshots/photo mode
 - [ ] Settings UI for Reborn (difficulty, mode, world name, invite policy)
 - [ ] Controller support check, key rebinding, accessibility
@@ -425,7 +426,8 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
-- 2026-12-07 05:42 (UTC+0): Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+- 2026-12-07 05:45 (UTC+0): Started: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+- 2026-12-07 05:42 (UTC+0): Sandsharks back in Super Bugs (paint now matches the live server; the grey look is NOT fixed): Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
 - 2026-12-05 07:40 (UTC+0): New wandering encounter from the original game: the Wounded Bandit. In the original, you'd come across a bandit calling for help - and it was a setup.
 - Every 25-40 minutes while you are out in the open, someone calls for help 30-50 m away (chat tells you how far and which way).
 - Get close and the wounded bandit begs for medical supplies; there are some 20-30 m away.
