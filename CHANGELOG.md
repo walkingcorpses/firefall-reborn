@@ -2,7 +2,7 @@
 
 Newest first. Release date: TBA.
 
-- **2026-12-07 05:59 (UTC+0)** - Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+- **2026-12-07 05:59 (UTC+0)** - Sandsharks have their colours back. They drew as a pale grey shell; now they are dark green with bright green fins. Their textures are a grey base that the game tints with the creature's own colours, but the sandshark's record pointed at the player-armour material, which does not apply creature colours; the installer's database patch now points it at the normal creature material. The texture and colours are the game's own. No picture of a live-game sandshark to compare with.
 
   ![Sandsharks have their colours back. They drew as a pale grey shell; now they are dark green with bright green fins (before / after in the picture: Vomica the Noxious). The cause: sandshark textures are a grey base that the game tints with the creature's own colours (greens for sandsharks), but the sandshark's record in the game database pointed at the player-armour material, which does not apply creature colours. Our installer's database patch now points it at the normal creature material, the one about 320 other creature models use. The texture and the colours are the game's own, nothing was repainted. We have no recording or picture of a sandshark from the live game, so if you remember them looking different, or have old screenshots or video, please share. Release TBA, nothing to download yet.](images/progress/2026-12-07_055943_1.jpg)
 
