@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-07_054219_2.jpg"><img src="images/progress/2026-12-07_054219_2.jpg" width="49%" alt="Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter."></a>
+  <a href="images/progress/2026-12-07_054219_1.jpg"><img src="images/progress/2026-12-07_054219_1.jpg" width="49%" alt="Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter."></a>
   <a href="images/progress/2026-12-05_074037_1.jpg"><img src="images/progress/2026-12-05_074037_1.jpg" width="49%" alt="New wandering encounter: the Wounded Bandit (and Big Brother)"></a>
   <a href="images/progress/2026-12-05_073214_1.jpg"><img src="images/progress/2026-12-05_073214_1.jpg" width="49%" alt="New wandering encounter: the Distress Beacon"></a>
-  <a href="images/progress/2026-12-05_071306_1.jpg"><img src="images/progress/2026-12-05_071306_1.jpg" width="49%" alt="New wandering encounters: Super Bugs (Kalidor the Giant, Akreatrix the Untame)"></a>
-  <a href="images/progress/2026-12-05_065412_1.jpg"><img src="images/progress/2026-12-05_065412_1.jpg" width="49%" alt="New world event: the Bandit Cache"></a>
 </p>
+
+**Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter.** - *2026-12-07 05:42 (UTC+0)*
+
+Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis
+
+---
 
 **New wandering encounter: the Wounded Bandit (and Big Brother)** - *2026-12-05 07:40 (UTC+0)*
 
@@ -60,33 +66,6 @@ New wandering encounter from the original game: the Distress Beacon. In the orig
 - Get all the supplies back: everyone within 150 m gets 1,500 XP.
 - Not yet: the short stun after the launch (the original also disabled you for a moment).
 Tested in the live client: from the marker to the last crate and the payout.
-
----
-
-**New wandering encounters: Super Bugs (Kalidor the Giant, Akreatrix the Untame)** - *2026-12-05 07:13 (UTC+0)*
-
-New wandering encounters from the original game: Super Bugs. In the original, a player out in Coral Forest would hear a loud rumbling and get a map marker to something that looked normal - until it was not. Two of the three kinds are back:
-- Every 25-40 minutes while you are out in the open, a "Seismic Activity Detected" marker appears 40-60 m away (the game's own marker for it).
-- Aranha nest: shoot the nest open and Kalidor the Giant comes out, a named Giant Aranha who keeps calling small Aranha to help him.
-- Culex hive: walk up to it and three waves of Culex pour out; kill them all and Akreatrix the Untame, a huge Culex with a ranged stinger, comes for you.
-- Kill the boss: everyone within 150 m gets 2,500 XP and 60-100 Crystite, plus the boss's own loot. Wandering encounters paid less than world events in the original, so these do too.
-- The third kind (a resource deposit hiding Vomica the Noxious, a Sandshark) works, but it stays out of the rotation for now: every Sandshark model in the game renders untextured grey (spotted while testing). That is on the roadmap to fix.
-Tested in the live client: all three kinds, from the marker to the boss kill and the payout.
-
----
-
-**New world event: the Bandit Cache** - *2026-12-05 06:54 (UTC+0)*
-
-New world event from the original game: the Bandit Cache. In the original game (patch 0.7.1725) a small bandit encampment could appear near you out in New Eden: a fire, awnings, supply crates and a few watchmen. Now it is back:
-- Every 20-35 minutes, while you are out in the open, a bandit camp sets up 40-60 m away and shows on your map as "Bandit Cache".
-- The camp is the real one: its layout is copied piece by piece from a camp seen in a 2016 recording of the live game - seven bandit caches, two shelters, torches, a campfire, barricades and the automated callbox, each at its recorded spot and facing.
-- The bandits are the gang seen around that camp: Black Hills Bandits, Shotgunners and Hounds.
-- Walk within 30 m and the watchmen set off the callbox: three waves of bandits come in, 20 seconds apart, then the Black Hills Leader arrives.
-- Kill the leader: everyone within 150 m gets 3,500 XP, and his datapad unlocks the caches.
-- Open each cache with E: 15-30 Crystite each, and a 1 in 4 chance of an Explosive Device.
-- The camp packs up 5 minutes after the leader falls, or after 15 minutes if nobody comes.
-Tested in the live client: camp placed, callbox triggered, all three waves and the leader arrived, the leader's death paid out and the caches opened.
-Not yet: the bandits do not teleport in with an effect, and the datapad is not a pickup (killing the leader unlocks the caches).
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -106,16 +85,16 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (47 of 144 roadmap items done) - last update 2026-12-05 07:40 (UTC+0)
+**Overall: `████████░░░░░░░░░░░░` 42%** (48 of 145 roadmap items done) - last update 2026-12-07 05:42 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
 | Phase 0 - Make it run (DONE) | `████████████` 100% | 7/7 |
 | Phase 1 - Launcher and install (DONE) | `████████████` 100% | 10/10 |
 | Phase 2 - Steam: achievements, friends, invites | `███████████░` 92% | 10/12 |
-| Phase 3 - The game itself (server side, from the game's own data) | `██████░░░░░░` 48% | 9/41 |
+| Phase 3 - The game itself (server side, from the game's own data) | `██████░░░░░░` 48% | 9/42 |
 | Phase 4 - Single player vs multiplayer | `█░░░░░░░░░░░` 7% | 0/7 |
-| Phase 5 - Polish and what the deep search found missing | `██░░░░░░░░░░` 17% | 1/12 |
+| Phase 5 - Polish and what the deep search found missing | `███░░░░░░░░░` 25% | 2/12 |
 | Phase 6 - Modernisation: make it look and feel like it was made today | `░░░░░░░░░░░░` 0% | 0/33 |
 | Phase 7 - Our own server (replace PIN) - decided 2026-10-20 (DONE) | `████████████` 100% | 10/10 |
 | Phase 8 - Dedicated servers and a server browser (owner 2026-10-29) | `░░░░░░░░░░░░` 0% | 0/12 |

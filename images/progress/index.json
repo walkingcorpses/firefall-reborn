@@ -1,5 +1,17 @@
 [
  {
+  "file": "images/progress/2026-12-07_054219_2.jpg",
+  "caption": "Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter.",
+  "text": "Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis",
+  "when": "2026-12-07 05:42 (UTC+0)"
+ },
+ {
+  "file": "images/progress/2026-12-07_054219_1.jpg",
+  "caption": "Vomica the Noxious, the Sandshark boss of the Super Bugs wandering encounter.",
+  "text": "Done: Sandsharks render untextured grey (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis",
+  "when": "2026-12-07 05:42 (UTC+0)"
+ },
+ {
   "file": "images/progress/2026-12-05_074037_1.jpg",
   "caption": "New wandering encounter: the Wounded Bandit (and Big Brother)",
   "text": "New wandering encounter from the original game: the Wounded Bandit. In the original, you'd come across a bandit calling for help - and it was a setup.\n- Every 25-40 minutes while you are out in the open, someone calls for help 30-50 m away (chat tells you how far and which way).\n- Get close and the wounded bandit begs for medical supplies; there are some 20-30 m away.\n- Bring them back to him: he shields himself and calls Big Brother, who teleports in with a shotgun and homing missiles.\n- Kill Big Brother: everyone within 150 m gets 1,500 XP. The bandit panics and gives up the location of his stolen supplies (a crate worth 40-70 Crystite, marked on the map) - unless he lied, which he does about one time in four, just like the original. After that, his life is yours.\nTested in the live client: from the call for help to the crate.",
