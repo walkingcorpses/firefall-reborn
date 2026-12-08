@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-08_074846_1.jpg"><img src="images/progress/2026-12-08_074846_1.jpg" width="49%" alt="Thumper items checked with the real items, cleaner ending"></a>
   <a href="images/progress/2026-12-08_065542_1.jpg"><img src="images/progress/2026-12-08_065542_1.jpg" width="49%" alt="Original thumpers, and fallen outposts turn the map red"></a>
   <a href="images/progress/2026-12-08_055135_1.jpg"><img src="images/progress/2026-12-08_055135_1.jpg" width="49%" alt="Outposts: area names, and sieges on the map"></a>
   <a href="images/progress/2026-12-08_051030_1.jpg"><img src="images/progress/2026-12-08_051030_1.jpg" width="49%" alt="World map in colour, with place names"></a>
-  <a href="images/progress/2026-12-08_030152_1.jpg"><img src="images/progress/2026-12-08_030152_1.jpg" width="49%" alt="The map fills in as you explore"></a>
 </p>
+
+**Thumper items checked with the real items, cleaner ending** - *2026-12-08 07:48 (UTC+0)*
+
+Follow-up on the original thumpers. Three things. First: every thumper item has now been tried through the real item path (take it from the inventory and use it), not only with a test command. Personal Thumper III, Squad Thumper III and Personal Tiki Thumper III each call down their own thumper, with their own model and name on the tracker entry; the screenshot shows the Tiki one. Second: the ending is cleaner. When the dig is done the thumper now reports itself completed, the tracker entry leaves at once, and then it lifts off. Before, the entry stayed on screen reading 'Thumping' with a stopped timer for the whole lift-off. Third, for anyone who read the last note: the picture freezes seen during testing were not in the game. The game kept drawing the whole time; it was our test screenshot tool going stale, and that tool is fixed. Not covered yet: a second player standing at someone else's thumper, and sending a thumper back early. How long the original stayed on 'completed' before lifting off is not known, ours is 2 seconds. Next: the glider and teleport screens, now that the client knows the outposts.
+
+---
 
 **Original thumpers, and fallen outposts turn the map red** - *2026-12-08 06:55 (UTC+0)*
 
@@ -67,16 +73,6 @@ The cause: the game colours land on the map only around friendly outposts, and o
 A correction to the earlier post about exploring: land around an outpost shows on the map even before you have been there. That is how the original works. Only land outside the reach of every outpost stays dark until you walk into it.
 
 One tower was held by the Chosen on the day of the recording. It is shown as Accord-held for now, because winning towers back is not in yet.
-
----
-
-**The map fills in as you explore** - *2026-12-08 03:01 (UTC+0)*
-
-The world map is now revealed as you explore, the way the original game did it. Each area of New Eden (Copacabana, Sunken Harbor, Thump Dump and the rest, 47 in all) shows on your map once you have walked into it, and it stays revealed for that character for good. Areas you have not visited yet stay dark.
-
-This replaces the first fix from earlier today, where the whole map was shown from the start. Which area is which comes from the game's own data, so the borders are the original ones.
-
-Your character starts with the area it stands in. Everything else fills in as you travel. Not known from the old recordings: whether the original also revealed areas through missions or levels. For now only walking in counts.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -96,7 +92,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 06:55 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 07:48 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
