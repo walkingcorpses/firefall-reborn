@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-08_095559_1.jpg"><img src="images/progress/2026-12-08_095559_1.jpg" width="49%" alt="All 158 weapon models checked, fast travel follow-up"></a>
   <a href="images/progress/2026-12-08_080205_1.jpg"><img src="images/progress/2026-12-08_080205_1.jpg" width="49%" alt="World map fast travel to outposts"></a>
   <a href="images/progress/2026-12-08_074846_1.jpg"><img src="images/progress/2026-12-08_074846_1.jpg" width="49%" alt="Thumper items checked with the real items, cleaner ending"></a>
   <a href="images/progress/2026-12-08_065542_1.jpg"><img src="images/progress/2026-12-08_065542_1.jpg" width="49%" alt="Original thumpers, and fallen outposts turn the map red"></a>
-  <a href="images/progress/2026-12-08_055135_1.jpg"><img src="images/progress/2026-12-08_055135_1.jpg" width="49%" alt="Outposts: area names, and sieges on the map"></a>
 </p>
+
+**All 158 weapon models checked, fast travel follow-up** - *2026-12-08 09:55 (UTC+0)*
+
+Two checks and one small fix. First, weapons: every distinct weapon model in the game data, 158 of them (player weapons, NPC weapons and carried objects such as bomb parts and crates), was put in the hands of an Accord Soldier and photographed in daylight. All 158 draw a textured model; none is white or missing. The screenshot is one sheet of 20 from that run. This is a rough check: the weapon is small in the picture, it is held by an NPC and seen in third person only, so a fine paint error would not show. Second, fast travel follow-up: the arrival spot was looked at for all 12 outposts that have a price, and each one puts you in the open at the outpost. The map menu's own rules were run too: it offers Teleport for Copacabana and Broken Shores, not for a watchtower, and after Broken Shores fell to the Chosen it hid the option and the server did not move the player. The map's resource scan mode also works: each outpost shows 'Resources Detected' with Crystite. The fix: the world map was only revealed on foot; driving into an area now reveals it as well. That fix is one line that calls the tested walking code, but it has not been driven yet: the test rig cannot hold a key down. Still to do by hand: that drive, clicking Teleport on the map with the mouse, and a second player at someone else's thumper.
+
+---
 
 **World map fast travel to outposts** - *2026-12-08 08:02 (UTC+0)*
 
@@ -55,18 +61,6 @@ Follow-up on the original thumpers. Three things. First: three thumper items hav
 **Original thumpers, and fallen outposts turn the map red** - *2026-12-08 06:55 (UTC+0)*
 
 Thumper items now call down the original thumper. Until now every thumper item showed as the same Accord Thumper with our own stand-in progress bar. Now the game client draws the thumper that belongs to the item (Personal, Squad, Tiki, each with its own model) and its original displays, exactly as it did on the live servers: the tracker entry on the right with the thumper's name, 'Defend <player>'s Thumper', the distance, a timer with the state (Initializing, then Thumping) and the Integrity and Capacity bars, plus the Thumper Status ring floating above the thumper. Integrity drops as creatures hit it; at zero the thumper is destroyed and the entry goes away. When the dig completes the thumper lifts off and the rewards are paid as before. Compared with a 2016 player screenshot: the tracker lines are the same. How: the original game sent a thumper as its own kind of object (a resource node), which our server never did; the object's layout and state numbers were read out of the 2016 client itself. Second fix: when the Chosen take an outpost in a siege, the land around it now turns red on the world map, as in the original (before, only the icon changed). The cause was on our side: the server was holding back the outpost's change of owner. Not covered yet: tested with one player and the Personal Thumper II; Squad and Tiki thumpers and a second player still need a check, and sending a thumper back early is not built. Next: more side-by-side checks against original screenshots.
-
----
-
-**Outposts: area names, and sieges on the map** - *2026-12-08 05:51 (UTC+0)*
-
-Two follow-ups to the outposts that went in earlier today.
-
-Walking into an outpost's area now shows its name across the screen (Broken Shores, Copacabana and the rest), and the minimap names the area you are in, as in the original.
-
-Sieges now show on the map: when the Chosen destroy an outpost's SIN uplink, the outpost's icon on the world map turns red, and it turns back when the outpost is defended or reclaimed. Not there yet: the red area around a lost outpost that the original map showed. The game can draw it (it does for an outpost that is already lost when you log in), but not yet for one that falls while you play.
-
-Also checked against original pictures today, with nothing to fix: the Omnidyne-M LGV, the Cobra Cycle, the Accord Thumper and the five basic battleframes. One difference found and still open: the thumper display. The original showed a timer with Integrity and Capacity bars and a large status ring above the thumper. Ours shows less. That is next.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -86,7 +80,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 08:02 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 09:55 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
