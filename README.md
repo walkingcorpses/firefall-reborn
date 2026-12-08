@@ -34,11 +34,23 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-08_055135_1.jpg"><img src="images/progress/2026-12-08_055135_1.jpg" width="49%" alt="Outposts: area names, and sieges on the map"></a>
   <a href="images/progress/2026-12-08_051030_1.jpg"><img src="images/progress/2026-12-08_051030_1.jpg" width="49%" alt="World map in colour, with place names"></a>
   <a href="images/progress/2026-12-08_030152_1.jpg"><img src="images/progress/2026-12-08_030152_1.jpg" width="49%" alt="The map fills in as you explore"></a>
   <a href="images/progress/2026-12-08_025909_1.jpg"><img src="images/progress/2026-12-08_025909_1.jpg" width="49%" alt="Character select paint and a sharper first start"></a>
-  <a href="images/progress/2026-12-08_023532_1.jpg"><img src="images/progress/2026-12-08_023532_1.jpg" width="49%" alt="The world map is back"></a>
 </p>
+
+**Outposts: area names, and sieges on the map** - *2026-12-08 05:51 (UTC+0)*
+
+Two follow-ups to the outposts that went in earlier today.
+
+Walking into an outpost's area now shows its name across the screen (Broken Shores, Copacabana and the rest), and the minimap names the area you are in, as in the original.
+
+Sieges now show on the map: when the Chosen destroy an outpost's SIN uplink, the outpost's icon on the world map turns red, and it turns back when the outpost is defended or reclaimed. Not there yet: the red area around a lost outpost that the original map showed. The game can draw it (it does for an outpost that is already lost when you log in), but not yet for one that falls while you play.
+
+Also checked against original pictures today, with nothing to fix: the Omnidyne-M LGV, the Cobra Cycle, the Accord Thumper and the five basic battleframes. One difference found and still open: the thumper display. The original showed a timer with Integrity and Capacity bars and a large status ring above the thumper. Ours shows less. That is next.
+
+---
 
 **World map in colour, with place names** - *2026-12-08 05:10 (UTC+0)*
 
@@ -71,16 +83,6 @@ Character select shows your battleframe in its real colours. The frame on the pe
 Sharper picture on first start. The 2016 game does not know today's graphics cards, so on a fresh install it fell back to Medium quality with low shadows, no ambient occlusion and no anti-aliasing, which made everything look flat. The launcher now writes High settings the first time you start the game. If you already have your own video settings, they are left alone.
 
 Correction to an earlier post: I wrote that the Starter Packs advert screen works at all the kiosks in Copacabana. It has been seen working at three of the four. The fourth has not been checked yet.
-
----
-
-**The world map is back** - *2026-12-08 02:35 (UTC+0)*
-
-The world map works again. Open it and you now see the land, the roads and the rivers under the markers, with the region name on top. Before, the flat map was black unless you zoomed all the way out to the globe.
-
-Cause: the game only draws the parts of the map your character has unlocked, and our server never told the game about any unlocked region, so every region was faded out to black. The server now sends the regions as unlocked.
-
-One difference from the original game: there the map was revealed region by region as you explored. For now everyone sees the whole map from the start. Discovery by exploring is not built yet.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -100,7 +102,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 05:10 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 05:51 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

@@ -1,5 +1,11 @@
 [
  {
+  "file": "images/progress/2026-12-08_055135_1.jpg",
+  "caption": "Outposts: area names, and sieges on the map",
+  "text": "Two follow-ups to the outposts that went in earlier today.\n\nWalking into an outpost's area now shows its name across the screen (Broken Shores, Copacabana and the rest), and the minimap names the area you are in, as in the original.\n\nSieges now show on the map: when the Chosen destroy an outpost's SIN uplink, the outpost's icon on the world map turns red, and it turns back when the outpost is defended or reclaimed. Not there yet: the red area around a lost outpost that the original map showed. The game can draw it (it does for an outpost that is already lost when you log in), but not yet for one that falls while you play.\n\nAlso checked against original pictures today, with nothing to fix: the Omnidyne-M LGV, the Cobra Cycle, the Accord Thumper and the five basic battleframes. One difference found and still open: the thumper display. The original showed a timer with Integrity and Capacity bars and a large status ring above the thumper. Ours shows less. That is next.",
+  "when": "2026-12-08 05:51 (UTC+0)"
+ },
+ {
   "file": "images/progress/2026-12-08_051030_1.jpg",
   "caption": "World map in colour, with place names",
   "text": "The world map now shows in its real colours, with the town names and level ranges on it, as in the original game. Before this it was washed blue and had no names.\n\nThe cause: the game colours land on the map only around friendly outposts, and our server did not send any. A recording of the live game from November 2016 holds all 24 outposts of New Eden (Copacabana, Broken Shores, Nutretic Processing, the watchtowers and the rest), so they are now sent exactly as Red 5's server sent them: same place, same reach, same name and level range.\n\nA correction to the earlier post about exploring: land around an outpost shows on the map even before you have been there. That is how the original works. Only land outside the reach of every outpost stays dark until you walk into it.\n\nOne tower was held by the Chosen on the day of the recording. It is shown as Accord-held for now, because winning towers back is not in yet.",
