@@ -432,6 +432,11 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-08 03:01 (UTC+0): The world map is now revealed as you explore, the way the original game did it. Each area of New Eden (Copacabana, Sunken Harbor, Thump Dump and the rest, 47 in all) shows on your map once you have walked into it, and it stays revealed for that character for good. Areas you have not visited yet stay dark.
+
+This replaces the first fix from earlier today, where the whole map was shown from the start. Which area is which comes from the game's own data, so the borders are the original ones.
+
+Your character starts with the area it stands in. Everything else fills in as you travel. Not known from the old recordings: whether the original also revealed areas through missions or levels. For now only walking in counts.
 - 2026-12-08 02:59 (UTC+0): Two fixes around starting the game, and one correction.
 
 Character select shows your battleframe in its real colours. The frame on the pedestal was drawn plain white for every character. It now wears the default paint of the frame you have equipped, taken from the game's own data: a Firecat stands there in red and cream, a starter frame in white and grey with its orange glow.
@@ -462,7 +467,7 @@ What changed: until now every terminal in town stood there dark. The original se
 
 Checked in game: Battleframe Garage (wrench hologram), Battleframe Station, Marketplace Terminal, Molecular Printer, Army Terminal, New You, LGV Rental Terminal and Accord Terminal all light up. Glider Pads still launch you once per step, as before.
 
-Also checked: the Starter Packs kiosks. Their advert screen (Red Bean Packs) works at all the real kiosks in Copacabana; it is part of the map itself. Nothing to fix there.
+Also checked: the Starter Packs kiosks. Their advert screen (Red Bean Packs) has been seen working at three of the four real kiosks in Copacabana (the fourth not checked); it is part of the map itself. Nothing to fix there.
 
 Not covered yet: objects that were not in the 2016 recording get no effects (we do not invent them). Effects that only ran for a few seconds in the recording (a Teleportal in use) are left out on purpose. The Codex stand still draws nothing. Ore deposits, bandit camp barricades and pickups got their recorded effects too but have not been looked at one by one yet.
 

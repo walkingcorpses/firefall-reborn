@@ -2,6 +2,14 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-08 03:01 (UTC+0)** - The world map is now revealed as you explore, the way the original game did it. Each area of New Eden (Copacabana, Sunken Harbor, Thump Dump and the rest, 47 in all) shows on your map once you have walked into it, and it stays revealed for that character for good. Areas you have not visited yet stay dark.
+
+This replaces the first fix from earlier today, where the whole map was shown from the start. Which area is which comes from the game's own data, so the borders are the original ones.
+
+Your character starts with the area it stands in. Everything else fills in as you travel. Not known from the old recordings: whether the original also revealed areas through missions or levels. For now only walking in counts.
+
+  ![The map fills in as you explore](images/progress/2026-12-08_030152_1.jpg)
+
 - **2026-12-08 02:59 (UTC+0)** - Two fixes around starting the game, and one correction.
 
 Character select shows your battleframe in its real colours. The frame on the pedestal was drawn plain white for every character. It now wears the default paint of the frame you have equipped, taken from the game's own data: a Firecat stands there in red and cream, a starter frame in white and grey with its orange glow.

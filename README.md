@@ -34,11 +34,21 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-08_030152_1.jpg"><img src="images/progress/2026-12-08_030152_1.jpg" width="49%" alt="The map fills in as you explore"></a>
   <a href="images/progress/2026-12-08_025909_1.jpg"><img src="images/progress/2026-12-08_025909_1.jpg" width="49%" alt="Character select paint and a sharper first start"></a>
   <a href="images/progress/2026-12-08_023532_1.jpg"><img src="images/progress/2026-12-08_023532_1.jpg" width="49%" alt="The world map is back"></a>
   <a href="images/progress/2026-12-08_010717_1.jpg"><img src="images/progress/2026-12-08_010717_1.jpg" width="49%" alt="Battleframes get their paint back"></a>
-  <a href="images/progress/2026-12-07_235749_4.jpg"><img src="images/progress/2026-12-07_235749_4.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
 </p>
+
+**The map fills in as you explore** - *2026-12-08 03:01 (UTC+0)*
+
+The world map is now revealed as you explore, the way the original game did it. Each area of New Eden (Copacabana, Sunken Harbor, Thump Dump and the rest, 47 in all) shows on your map once you have walked into it, and it stays revealed for that character for good. Areas you have not visited yet stay dark.
+
+This replaces the first fix from earlier today, where the whole map was shown from the start. Which area is which comes from the game's own data, so the borders are the original ones.
+
+Your character starts with the area it stands in. Everything else fills in as you travel. Not known from the old recordings: whether the original also revealed areas through missions or levels. For now only walking in counts.
+
+---
 
 **Character select paint and a sharper first start** - *2026-12-08 02:59 (UTC+0)*
 
@@ -76,22 +86,6 @@ Not covered yet: paint you pick yourself is not saved, so each frame shows its d
 Next: the rest of the texture check (other frames, vehicles, loot, other zones).
 
 Release is still TBA, nothing to download yet.
-
----
-
-**Town terminals light up: holograms and screens are back** - *2026-12-07 23:57 (UTC+0)*
-
-Town terminals and stations now show their holograms and lights, like on the live servers.
-
-What changed: until now every terminal in town stood there dark. The original server kept a set of status effects on each of them (power on, the floating hologram icon, glowing lines, idle animation) and the game client draws those by itself once the server sends them. Our server sent none. Now it sends the same effects the live server did, taken from the 2016 gameplay recording: 56 kinds of objects.
-
-Checked in game: Battleframe Garage (wrench hologram), Battleframe Station, Marketplace Terminal, Molecular Printer, Army Terminal, New You, LGV Rental Terminal and Accord Terminal all light up. Glider Pads still launch you once per step, as before.
-
-Also checked: the Starter Packs kiosks. Their advert screen (Red Bean Packs) works at all the real kiosks in Copacabana; it is part of the map itself. Nothing to fix there.
-
-Not covered yet: objects that were not in the 2016 recording get no effects (we do not invent them). Effects that only ran for a few seconds in the recording (a Teleportal in use) are left out on purpose. The Codex stand still draws nothing. Ore deposits, bandit camp barricades and pickups got their recorded effects too but have not been looked at one by one yet.
-
-Next: the rest of the texture check (parked vehicles near the Accord building, HD texture pack compared with the original files).
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -111,7 +105,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 02:59 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 03:01 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

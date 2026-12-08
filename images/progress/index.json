@@ -1,5 +1,11 @@
 [
  {
+  "file": "images/progress/2026-12-08_030152_1.jpg",
+  "caption": "The map fills in as you explore",
+  "text": "The world map is now revealed as you explore, the way the original game did it. Each area of New Eden (Copacabana, Sunken Harbor, Thump Dump and the rest, 47 in all) shows on your map once you have walked into it, and it stays revealed for that character for good. Areas you have not visited yet stay dark.\n\nThis replaces the first fix from earlier today, where the whole map was shown from the start. Which area is which comes from the game's own data, so the borders are the original ones.\n\nYour character starts with the area it stands in. Everything else fills in as you travel. Not known from the old recordings: whether the original also revealed areas through missions or levels. For now only walking in counts.",
+  "when": "2026-12-08 03:01 (UTC+0)"
+ },
+ {
   "file": "images/progress/2026-12-08_025909_1.jpg",
   "caption": "Character select paint and a sharper first start",
   "text": "Two fixes around starting the game, and one correction.\n\nCharacter select shows your battleframe in its real colours. The frame on the pedestal was drawn plain white for every character. It now wears the default paint of the frame you have equipped, taken from the game's own data: a Firecat stands there in red and cream, a starter frame in white and grey with its orange glow.\n\nSharper picture on first start. The 2016 game does not know today's graphics cards, so on a fresh install it fell back to Medium quality with low shadows, no ambient occlusion and no anti-aliasing, which made everything look flat. The launcher now writes High settings the first time you start the game. If you already have your own video settings, they are left alone.\n\nCorrection to an earlier post: I wrote that the Starter Packs advert screen works at all the kiosks in Copacabana. It has been seen working at three of the four. The fourth has not been checked yet.",
