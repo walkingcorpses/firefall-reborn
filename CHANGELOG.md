@@ -2,6 +2,16 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-08 02:59 (UTC+0)** - Two fixes around starting the game, and one correction.
+
+Character select shows your battleframe in its real colours. The frame on the pedestal was drawn plain white for every character. It now wears the default paint of the frame you have equipped, taken from the game's own data: a Firecat stands there in red and cream, a starter frame in white and grey with its orange glow.
+
+Sharper picture on first start. The 2016 game does not know today's graphics cards, so on a fresh install it fell back to Medium quality with low shadows, no ambient occlusion and no anti-aliasing, which made everything look flat. The launcher now writes High settings the first time you start the game. If you already have your own video settings, they are left alone.
+
+Correction to an earlier post: I wrote that the Starter Packs advert screen works at all the kiosks in Copacabana. It has been seen working at three of the four. The fourth has not been checked yet.
+
+  ![Character select paint and a sharper first start](images/progress/2026-12-08_025909_1.jpg)
+
 - **2026-12-08 02:35 (UTC+0)** - The world map works again. Open it and you now see the land, the roads and the rivers under the markers, with the region name on top. Before, the flat map was black unless you zoomed all the way out to the globe.
 
 Cause: the game only draws the parts of the map your character has unlocked, and our server never told the game about any unlocked region, so every region was faded out to black. The server now sends the regions as unlocked.

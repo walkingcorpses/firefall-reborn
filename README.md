@@ -34,11 +34,23 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-08_025909_1.jpg"><img src="images/progress/2026-12-08_025909_1.jpg" width="49%" alt="Character select paint and a sharper first start"></a>
   <a href="images/progress/2026-12-08_023532_1.jpg"><img src="images/progress/2026-12-08_023532_1.jpg" width="49%" alt="The world map is back"></a>
   <a href="images/progress/2026-12-08_010717_1.jpg"><img src="images/progress/2026-12-08_010717_1.jpg" width="49%" alt="Battleframes get their paint back"></a>
   <a href="images/progress/2026-12-07_235749_4.jpg"><img src="images/progress/2026-12-07_235749_4.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
-  <a href="images/progress/2026-12-07_235749_3.jpg"><img src="images/progress/2026-12-07_235749_3.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
 </p>
+
+**Character select paint and a sharper first start** - *2026-12-08 02:59 (UTC+0)*
+
+Two fixes around starting the game, and one correction.
+
+Character select shows your battleframe in its real colours. The frame on the pedestal was drawn plain white for every character. It now wears the default paint of the frame you have equipped, taken from the game's own data: a Firecat stands there in red and cream, a starter frame in white and grey with its orange glow.
+
+Sharper picture on first start. The 2016 game does not know today's graphics cards, so on a fresh install it fell back to Medium quality with low shadows, no ambient occlusion and no anti-aliasing, which made everything look flat. The launcher now writes High settings the first time you start the game. If you already have your own video settings, they are left alone.
+
+Correction to an earlier post: I wrote that the Starter Packs advert screen works at all the kiosks in Copacabana. It has been seen working at three of the four. The fourth has not been checked yet.
+
+---
 
 **The world map is back** - *2026-12-08 02:35 (UTC+0)*
 
@@ -99,7 +111,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 02:35 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 02:59 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

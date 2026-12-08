@@ -239,7 +239,8 @@ are recreated **however we see fit**. They do not have to match the original; th
       the client opens, what each shows, and what is missing without the host, then decide what to rebuild
 - [x] **World map black unless zoomed out to the globe** (fixed 2026-12-08): the map only draws the sub-zone regions a
       character has unlocked (BaseController ZoneUnlocks / RegionUnlocks bits) and the server sent none. Now all are
-      sent as unlocked. Open: the original revealed regions as you explored; per-character discovery is not built
+      sent as unlocked. Since 2026-12-08 the map is revealed as you explore, as in the original: walking into a sub-zone
+      unlocks it for that character for good (MatrixSession.Discovery.cs, bits from the game's own data)
 - [~] Chat, squads, **armies (guilds)**, friends list, emotes, social
 - [x] **Sandsharks render untextured grey** (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis _(done 2026-12-07 05:59 (UTC+0))_
       81337 Toxic Sandshark / Vomica, 96477 Nightmare Toxic Sandshark); same warpaint palettes as creatures that render fine,
@@ -431,6 +432,13 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-08 02:59 (UTC+0): Two fixes around starting the game, and one correction.
+
+Character select shows your battleframe in its real colours. The frame on the pedestal was drawn plain white for every character. It now wears the default paint of the frame you have equipped, taken from the game's own data: a Firecat stands there in red and cream, a starter frame in white and grey with its orange glow.
+
+Sharper picture on first start. The 2016 game does not know today's graphics cards, so on a fresh install it fell back to Medium quality with low shadows, no ambient occlusion and no anti-aliasing, which made everything look flat. The launcher now writes High settings the first time you start the game. If you already have your own video settings, they are left alone.
+
+Correction to an earlier post: I wrote that the Starter Packs advert screen works at all the kiosks in Copacabana. It has been seen working at three of the four. The fourth has not been checked yet.
 - 2026-12-08 02:35 (UTC+0): The world map works again. Open it and you now see the land, the roads and the rivers under the markers, with the region name on top. Before, the flat map was black unless you zoomed all the way out to the globe.
 
 Cause: the game only draws the parts of the map your character has unlocked, and our server never told the game about any unlocked region, so every region was faded out to black. The server now sends the regions as unlocked.
