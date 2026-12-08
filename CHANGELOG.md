@@ -2,6 +2,21 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-08 01:07 (UTC+0)** - Battleframes were being drawn without any paint. The server never told the game which colours a player's frame wears, so every player frame showed plain white armour, whatever frame it was.
+
+What changed:
+- Every player battleframe now gets its own default paint from the game's data, the same way NPC frames already did. Example from testing: the frame in the screenshot was plain white before and is now its proper red and cream.
+- Things a player builds wear the owner's colours. The Engineer's Heavy Turret was drawn solid yellow; it now takes the paint of the frame that placed it. The colour layout comes from a 2016 recording of the live game (a Heavy Turret next to its owner's frame).
+- Checked while here: the remaining 46 kinds of world fixtures that got their screens, holograms and lights back yesterday. All of them draw.
+
+Not covered yet: paint you pick yourself is not saved, so each frame shows its default colours for now. Only one frame and one turret were checked in game. The Codex stand still shows no screen.
+
+Next: the rest of the texture check (other frames, vehicles, loot, other zones).
+
+Release is still TBA, nothing to download yet.
+
+  ![Battleframes get their paint back](images/progress/2026-12-08_010717_1.jpg)
+
 - **2026-12-07 23:57 (UTC+0)** - Town terminals and stations now show their holograms and lights, like on the live servers.
 
 What changed: until now every terminal in town stood there dark. The original server kept a set of status effects on each of them (power on, the floating hologram icon, glowing lines, idle animation) and the game client draws those by itself once the server sends them. Our server sent none. Now it sends the same effects the live server did, taken from the 2016 gameplay recording: 56 kinds of objects.
