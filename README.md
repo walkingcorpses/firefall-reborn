@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-08_080205_1.jpg"><img src="images/progress/2026-12-08_080205_1.jpg" width="49%" alt="World map fast travel to outposts"></a>
   <a href="images/progress/2026-12-08_074846_1.jpg"><img src="images/progress/2026-12-08_074846_1.jpg" width="49%" alt="Thumper items checked with the real items, cleaner ending"></a>
   <a href="images/progress/2026-12-08_065542_1.jpg"><img src="images/progress/2026-12-08_065542_1.jpg" width="49%" alt="Original thumpers, and fallen outposts turn the map red"></a>
   <a href="images/progress/2026-12-08_055135_1.jpg"><img src="images/progress/2026-12-08_055135_1.jpg" width="49%" alt="Outposts: area names, and sieges on the map"></a>
-  <a href="images/progress/2026-12-08_051030_1.jpg"><img src="images/progress/2026-12-08_051030_1.jpg" width="49%" alt="World map in colour, with place names"></a>
 </p>
+
+**World map fast travel to outposts** - *2026-12-08 08:02 (UTC+0)*
+
+Fast travel from the world map works again, as in the original. Open the map, right-click an outpost, pick Teleport and confirm: the outpost's price is taken from your Credits and you arrive there. The menu and the confirm step are the game's own; what was missing was the server's answer, so until now the choice did nothing. Prices are the ones recorded from the live game in November 2016: 50 Credits for Copacabana, up to 75 for the far outposts. Watchtowers have no price and cannot be travelled to, as before. An outpost held by the Chosen refuses. Tested: the client's own teleport request to Sunken Harbor, then Trans-Hub and Copacabana; 70, 65 and 50 Credits taken and the arrival on open ground each time (screenshot: arrival at Trans-Hub). With too few Credits nothing happens and chat says the price. Not known from the recordings: the exact spot the original put you on; ours is beside the outpost's centre. Not checked yet: the arrival spot at the other nine outposts, and clicking through the map menu by hand (the same request was sent by script).
+
+---
 
 **Thumper items checked with the real items, cleaner ending** - *2026-12-08 07:48 (UTC+0)*
 
@@ -61,18 +67,6 @@ Walking into an outpost's area now shows its name across the screen (Broken Shor
 Sieges now show on the map: when the Chosen destroy an outpost's SIN uplink, the outpost's icon on the world map turns red, and it turns back when the outpost is defended or reclaimed. Not there yet: the red area around a lost outpost that the original map showed. The game can draw it (it does for an outpost that is already lost when you log in), but not yet for one that falls while you play.
 
 Also checked against original pictures today, with nothing to fix: the Omnidyne-M LGV, the Cobra Cycle, the Accord Thumper and the five basic battleframes. One difference found and still open: the thumper display. The original showed a timer with Integrity and Capacity bars and a large status ring above the thumper. Ours shows less. That is next.
-
----
-
-**World map in colour, with place names** - *2026-12-08 05:10 (UTC+0)*
-
-The world map now shows in its real colours, with the town names and level ranges on it, as in the original game. Before this it was washed blue and had no names.
-
-The cause: the game colours land on the map only around friendly outposts, and our server did not send any. A recording of the live game from November 2016 holds all 24 outposts of New Eden (Copacabana, Broken Shores, Nutretic Processing, the watchtowers and the rest), so they are now sent exactly as Red 5's server sent them: same place, same reach, same name and level range.
-
-A correction to the earlier post about exploring: land around an outpost shows on the map even before you have been there. That is how the original works. Only land outside the reach of every outpost stays dark until you walk into it.
-
-One tower was held by the Chosen on the day of the recording. It is shown as Accord-held for now, because winning towers back is not in yet.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -92,7 +86,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 07:48 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 08:02 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
