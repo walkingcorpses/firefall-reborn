@@ -2,6 +2,10 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-08 06:55 (UTC+0)** - Thumper items now call down the original thumper. Until now every thumper item showed as the same Accord Thumper with our own stand-in progress bar. Now the game client draws the thumper that belongs to the item (Personal, Squad, Tiki, each with its own model) and its original displays, exactly as it did on the live servers: the tracker entry on the right with the thumper's name, 'Defend <player>'s Thumper', the distance, a timer with the state (Initializing, then Thumping) and the Integrity and Capacity bars, plus the Thumper Status ring floating above the thumper. Integrity drops as creatures hit it; at zero the thumper is destroyed and the entry goes away. When the dig completes the thumper lifts off and the rewards are paid as before. Compared with a 2016 player screenshot: the tracker lines are the same. How: the original game sent a thumper as its own kind of object (a resource node), which our server never did; the object's layout and state numbers were read out of the 2016 client itself. Second fix: when the Chosen take an outpost in a siege, the land around it now turns red on the world map, as in the original (before, only the icon changed). The cause was on our side: the server was holding back the outpost's change of owner. Not covered yet: tested with one player and the Personal Thumper II; Squad and Tiki thumpers and a second player still need a check, and sending a thumper back early is not built. Next: more side-by-side checks against original screenshots.
+
+  ![Original thumpers, and fallen outposts turn the map red](images/progress/2026-12-08_065542_1.jpg)
+
 - **2026-12-08 05:51 (UTC+0)** - Two follow-ups to the outposts that went in earlier today.
 
 Walking into an outpost's area now shows its name across the screen (Broken Shores, Copacabana and the rest), and the minimap names the area you are in, as in the original.
