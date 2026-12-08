@@ -34,11 +34,23 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-08_051030_1.jpg"><img src="images/progress/2026-12-08_051030_1.jpg" width="49%" alt="World map in colour, with place names"></a>
   <a href="images/progress/2026-12-08_030152_1.jpg"><img src="images/progress/2026-12-08_030152_1.jpg" width="49%" alt="The map fills in as you explore"></a>
   <a href="images/progress/2026-12-08_025909_1.jpg"><img src="images/progress/2026-12-08_025909_1.jpg" width="49%" alt="Character select paint and a sharper first start"></a>
   <a href="images/progress/2026-12-08_023532_1.jpg"><img src="images/progress/2026-12-08_023532_1.jpg" width="49%" alt="The world map is back"></a>
-  <a href="images/progress/2026-12-08_010717_1.jpg"><img src="images/progress/2026-12-08_010717_1.jpg" width="49%" alt="Battleframes get their paint back"></a>
 </p>
+
+**World map in colour, with place names** - *2026-12-08 05:10 (UTC+0)*
+
+The world map now shows in its real colours, with the town names and level ranges on it, as in the original game. Before this it was washed blue and had no names.
+
+The cause: the game colours land on the map only around friendly outposts, and our server did not send any. A recording of the live game from November 2016 holds all 24 outposts of New Eden (Copacabana, Broken Shores, Nutretic Processing, the watchtowers and the rest), so they are now sent exactly as Red 5's server sent them: same place, same reach, same name and level range.
+
+A correction to the earlier post about exploring: land around an outpost shows on the map even before you have been there. That is how the original works. Only land outside the reach of every outpost stays dark until you walk into it.
+
+One tower was held by the Chosen on the day of the recording. It is shown as Accord-held for now, because winning towers back is not in yet.
+
+---
 
 **The map fills in as you explore** - *2026-12-08 03:01 (UTC+0)*
 
@@ -69,23 +81,6 @@ The world map works again. Open it and you now see the land, the roads and the r
 Cause: the game only draws the parts of the map your character has unlocked, and our server never told the game about any unlocked region, so every region was faded out to black. The server now sends the regions as unlocked.
 
 One difference from the original game: there the map was revealed region by region as you explored. For now everyone sees the whole map from the start. Discovery by exploring is not built yet.
-
----
-
-**Battleframes get their paint back** - *2026-12-08 01:07 (UTC+0)*
-
-Battleframes were being drawn without any paint. The server never told the game which colours a player's frame wears, so every player frame showed plain white armour, whatever frame it was.
-
-What changed:
-- Every player battleframe now gets its own default paint from the game's data, the same way NPC frames already did. Example from testing: the frame in the screenshot was plain white before and is now its proper red and cream.
-- Things a player builds wear the owner's colours. The Engineer's Heavy Turret was drawn solid yellow; it now takes the paint of the frame that placed it. The colour layout comes from a 2016 recording of the live game (a Heavy Turret next to its owner's frame).
-- Checked while here: the remaining 46 kinds of world fixtures that got their screens, holograms and lights back yesterday. All of them draw.
-
-Not covered yet: paint you pick yourself is not saved, so each frame shows its default colours for now. Only one frame and one turret were checked in game. The Codex stand still shows no screen.
-
-Next: the rest of the texture check (other frames, vehicles, loot, other zones).
-
-Release is still TBA, nothing to download yet.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -105,7 +100,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 03:01 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 05:10 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

@@ -2,6 +2,16 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-08 05:10 (UTC+0)** - The world map now shows in its real colours, with the town names and level ranges on it, as in the original game. Before this it was washed blue and had no names.
+
+The cause: the game colours land on the map only around friendly outposts, and our server did not send any. A recording of the live game from November 2016 holds all 24 outposts of New Eden (Copacabana, Broken Shores, Nutretic Processing, the watchtowers and the rest), so they are now sent exactly as Red 5's server sent them: same place, same reach, same name and level range.
+
+A correction to the earlier post about exploring: land around an outpost shows on the map even before you have been there. That is how the original works. Only land outside the reach of every outpost stays dark until you walk into it.
+
+One tower was held by the Chosen on the day of the recording. It is shown as Accord-held for now, because winning towers back is not in yet.
+
+  ![World map in colour, with place names](images/progress/2026-12-08_051030_1.jpg)
+
 - **2026-12-08 03:01 (UTC+0)** - The world map is now revealed as you explore, the way the original game did it. Each area of New Eden (Copacabana, Sunken Harbor, Thump Dump and the rest, 47 in all) shows on your map once you have walked into it, and it stays revealed for that character for good. Areas you have not visited yet stay dark.
 
 This replaces the first fix from earlier today, where the whole map was shown from the start. Which area is which comes from the game's own data, so the borders are the original ones.
