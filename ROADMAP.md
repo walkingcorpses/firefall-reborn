@@ -237,9 +237,9 @@ are recreated **however we see fit**. They do not have to match the original; th
 - [~] **In-game web panels** (the client loads panels such as map, market, store and news from a web host Red 5 ran, which
       served HTML plus `/ingame/api/...` data). Owner is not sure what these cover: **investigate later** - find which panels
       the client opens, what each shows, and what is missing without the host, then decide what to rebuild
-- [ ] **World map black unless zoomed out to the globe** (owner 2026-11-18: do it when more people use it). Found so far:
-      the flat map's fade mask and tiles are fine, the map's own terrain picture comes out black; notes in the work log
-      and branch `map-wip` (recorded melding perimeters + outposts replayed on join, did not fix it alone)
+- [x] **World map black unless zoomed out to the globe** (fixed 2026-12-08): the map only draws the sub-zone regions a
+      character has unlocked (BaseController ZoneUnlocks / RegionUnlocks bits) and the server sent none. Now all are
+      sent as unlocked. Open: the original revealed regions as you explored; per-character discovery is not built
 - [~] Chat, squads, **armies (guilds)**, friends list, emotes, social
 - [x] **Sandsharks render untextured grey** (owner screenshot 2026-12-05, Vomica the Noxious): every sandshark model (chassis _(done 2026-12-07 05:59 (UTC+0))_
       81337 Toxic Sandshark / Vomica, 96477 Nightmare Toxic Sandshark); same warpaint palettes as creatures that render fine,
@@ -431,6 +431,11 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-08 02:35 (UTC+0): The world map works again. Open it and you now see the land, the roads and the rivers under the markers, with the region name on top. Before, the flat map was black unless you zoomed all the way out to the globe.
+
+Cause: the game only draws the parts of the map your character has unlocked, and our server never told the game about any unlocked region, so every region was faded out to black. The server now sends the regions as unlocked.
+
+One difference from the original game: there the map was revealed region by region as you explored. For now everyone sees the whole map from the start. Discovery by exploring is not built yet.
 - 2026-12-08 01:07 (UTC+0): Battleframes were being drawn without any paint. The server never told the game which colours a player's frame wears, so every player frame showed plain white armour, whatever frame it was.
 
 What changed:

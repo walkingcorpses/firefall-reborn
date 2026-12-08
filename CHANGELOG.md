@@ -2,6 +2,14 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-08 02:35 (UTC+0)** - The world map works again. Open it and you now see the land, the roads and the rivers under the markers, with the region name on top. Before, the flat map was black unless you zoomed all the way out to the globe.
+
+Cause: the game only draws the parts of the map your character has unlocked, and our server never told the game about any unlocked region, so every region was faded out to black. The server now sends the regions as unlocked.
+
+One difference from the original game: there the map was revealed region by region as you explored. For now everyone sees the whole map from the start. Discovery by exploring is not built yet.
+
+  ![The world map is back](images/progress/2026-12-08_023532_1.jpg)
+
 - **2026-12-08 01:07 (UTC+0)** - Battleframes were being drawn without any paint. The server never told the game which colours a player's frame wears, so every player frame showed plain white armour, whatever frame it was.
 
 What changed:

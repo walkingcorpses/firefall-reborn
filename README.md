@@ -34,11 +34,21 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-08_023532_1.jpg"><img src="images/progress/2026-12-08_023532_1.jpg" width="49%" alt="The world map is back"></a>
   <a href="images/progress/2026-12-08_010717_1.jpg"><img src="images/progress/2026-12-08_010717_1.jpg" width="49%" alt="Battleframes get their paint back"></a>
   <a href="images/progress/2026-12-07_235749_4.jpg"><img src="images/progress/2026-12-07_235749_4.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
   <a href="images/progress/2026-12-07_235749_3.jpg"><img src="images/progress/2026-12-07_235749_3.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
-  <a href="images/progress/2026-12-07_235749_2.jpg"><img src="images/progress/2026-12-07_235749_2.jpg" width="49%" alt="Town terminals light up: holograms and screens are back"></a>
 </p>
+
+**The world map is back** - *2026-12-08 02:35 (UTC+0)*
+
+The world map works again. Open it and you now see the land, the roads and the rivers under the markers, with the region name on top. Before, the flat map was black unless you zoomed all the way out to the globe.
+
+Cause: the game only draws the parts of the map your character has unlocked, and our server never told the game about any unlocked region, so every region was faded out to black. The server now sends the regions as unlocked.
+
+One difference from the original game: there the map was revealed region by region as you explored. For now everyone sees the whole map from the start. Discovery by exploring is not built yet.
+
+---
 
 **Battleframes get their paint back** - *2026-12-08 01:07 (UTC+0)*
 
@@ -89,7 +99,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `████████░░░░░░░░░░░░` 42%** (48 of 145 roadmap items done) - last update 2026-12-08 01:07 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 02:35 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
@@ -98,7 +108,7 @@ Newer screenshots are added here as the project moves along; the full history is
 | Phase 2 - Steam: achievements, friends, invites | `███████████░` 92% | 10/12 |
 | Phase 3 - The game itself (server side, from the game's own data) | `██████░░░░░░` 48% | 9/42 |
 | Phase 4 - Single player vs multiplayer | `█░░░░░░░░░░░` 7% | 0/7 |
-| Phase 5 - Polish and what the deep search found missing | `███░░░░░░░░░` 25% | 2/12 |
+| Phase 5 - Polish and what the deep search found missing | `████░░░░░░░░` 33% | 3/12 |
 | Phase 6 - Modernisation: make it look and feel like it was made today | `░░░░░░░░░░░░` 0% | 0/33 |
 | Phase 7 - Our own server (replace PIN) - decided 2026-10-20 (DONE) | `████████████` 100% | 10/10 |
 | Phase 8 - Dedicated servers and a server browser (owner 2026-10-29) | `░░░░░░░░░░░░` 0% | 0/12 |

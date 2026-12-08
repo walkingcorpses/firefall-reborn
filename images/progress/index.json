@@ -1,5 +1,11 @@
 [
  {
+  "file": "images/progress/2026-12-08_023532_1.jpg",
+  "caption": "The world map is back",
+  "text": "The world map works again. Open it and you now see the land, the roads and the rivers under the markers, with the region name on top. Before, the flat map was black unless you zoomed all the way out to the globe.\n\nCause: the game only draws the parts of the map your character has unlocked, and our server never told the game about any unlocked region, so every region was faded out to black. The server now sends the regions as unlocked.\n\nOne difference from the original game: there the map was revealed region by region as you explored. For now everyone sees the whole map from the start. Discovery by exploring is not built yet.",
+  "when": "2026-12-08 02:35 (UTC+0)"
+ },
+ {
   "file": "images/progress/2026-12-08_010717_1.jpg",
   "caption": "Battleframes get their paint back",
   "text": "Battleframes were being drawn without any paint. The server never told the game which colours a player's frame wears, so every player frame showed plain white armour, whatever frame it was.\n\nWhat changed:\n- Every player battleframe now gets its own default paint from the game's data, the same way NPC frames already did. Example from testing: the frame in the screenshot was plain white before and is now its proper red and cream.\n- Things a player builds wear the owner's colours. The Engineer's Heavy Turret was drawn solid yellow; it now takes the paint of the frame that placed it. The colour layout comes from a 2016 recording of the live game (a Heavy Turret next to its owner's frame).\n- Checked while here: the remaining 46 kinds of world fixtures that got their screens, holograms and lights back yesterday. All of them draw.\n\nNot covered yet: paint you pick yourself is not saved, so each frame shows its default colours for now. Only one frame and one turret were checked in game. The Codex stand still shows no screen.\n\nNext: the rest of the texture check (other frames, vehicles, loot, other zones).\n\nRelease is still TBA, nothing to download yet.",
