@@ -2,6 +2,18 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-18 17:08 (UTC+0)** - New wandering encounter: LGV Ambush.
+
+While you are driving an LGV, every 20-35 minutes an ambush site can turn up 70-100 m from you: three Wrecked LGVs, a Civilian Hostage calling for help, and an Anti-LGV mine nearby. Drive within 3 m of the mine and your LGV is destroyed and you are thrown out, so watch for it, or disarm it on foot with E. Come within 30 m and six Black Hills bandits attack you; two of them shoot the hostage. With every bandit down a reward crate appears with the map marker 'Bandit Ambush Reward': opening it gives everyone within 150 m 1,500 XP and 30-50 Crystite, twice that if the hostage is still alive.
+
+The wrecks, mine, hostage, bandits and marker are the game's own; the timing and reward amounts are ours, because those were server data and are lost.
+
+Tested in game: wrecks, hostage and bandits draw (picture); with two bandits shooting it the hostage lasted about a minute; both payouts (hostage alive = double, hostage dead) worked. Not tested in play: the mine blowing up a driven LGV (the code is in, but a test run cannot drive). No explosion or teleport-in effects yet.
+
+Release date still TBA; nothing to download yet.
+
+  ![New wandering encounter: LGV Ambush](images/progress/2026-12-18_170819_1.jpg)
+
 - **2026-12-18 16:57 (UTC+0)** - New wandering encounter: Captive Civilians (the wiki's 'Distress Call').
 
 When you are near Broken Shores or Nutretic Processing (the two places the original had it), every 25-40 minutes a bandit camp can turn up 120-220 m from the outpost, with the map marker 'Captive Civilians' and a chat line pointing the way. Three Civilian Cages stand there, each with a Captive Civilian inside, guarded by Black Hills bandits and two Bandit Hounds. Come within 35 m and they attack (with the camp's own lines, like 'Huh? Aw man! How'd you find us!?'). Once the gang is down, open each cage with E: the civilian walks out to the middle of the camp, thanks you ('We'll rest up then head back to town, thanks again.') and drops 15-25 Crystite for you. Free all three and everyone within 150 m gets 1,500 XP (plus the usual event Red Beans).

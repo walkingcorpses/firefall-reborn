@@ -34,11 +34,25 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-18_170819_1.jpg"><img src="images/progress/2026-12-18_170819_1.jpg" width="49%" alt="New wandering encounter: LGV Ambush"></a>
   <a href="images/progress/2026-12-18_165757_1.jpg"><img src="images/progress/2026-12-18_165757_1.jpg" width="49%" alt="New wandering encounter: Captive Civilians"></a>
   <a href="images/progress/2026-12-18_164724_1.jpg"><img src="images/progress/2026-12-18_164724_1.jpg" width="49%" alt="New wandering encounter: The Birds"></a>
   <a href="images/progress/2026-12-18_162725_1.jpg"><img src="images/progress/2026-12-18_162725_1.jpg" width="49%" alt="SIN uplink towers stand at their outposts again"></a>
-  <a href="images/progress/2026-12-18_155139_1.jpg"><img src="images/progress/2026-12-18_155139_1.jpg" width="49%" alt="Launcher port fix, frame levels at login, Codex check"></a>
 </p>
+
+**New wandering encounter: LGV Ambush** - *2026-12-18 17:08 (UTC+0)*
+
+.
+
+While you are driving an LGV, every 20-35 minutes an ambush site can turn up 70-100 m from you: three Wrecked LGVs, a Civilian Hostage calling for help, and an Anti-LGV mine nearby. Drive within 3 m of the mine and your LGV is destroyed and you are thrown out, so watch for it, or disarm it on foot with E. Come within 30 m and six Black Hills bandits attack you; two of them shoot the hostage. With every bandit down a reward crate appears with the map marker 'Bandit Ambush Reward': opening it gives everyone within 150 m 1,500 XP and 30-50 Crystite, twice that if the hostage is still alive.
+
+The wrecks, mine, hostage, bandits and marker are the game's own; the timing and reward amounts are ours, because those were server data and are lost.
+
+Tested in game: wrecks, hostage and bandits draw (picture); with two bandits shooting it the hostage lasted about a minute; both payouts (hostage alive = double, hostage dead) worked. Not tested in play: the mine blowing up a driven LGV (the code is in, but a test run cannot drive). No explosion or teleport-in effects yet.
+
+Release date still TBA; nothing to download yet.
+
+---
 
 **New wandering encounter: Captive Civilians** - *2026-12-18 16:57 (UTC+0)*
 
@@ -81,22 +95,6 @@ Tested in game at Broken Shores: two attacks held (the same tower both times), o
 Also checked: the Codex datapads from the last update. The only achievement that counts codices is 'Codex Collector: Homecoming' (4 codices inside the Homecoming mission), and the 2016 game has no codex screen, so the open-world datapads did nothing you could see back then either.
 
 Release date still TBA; nothing to download yet.
-
----
-
-**Launcher port fix, frame levels at login, Codex check** - *2026-12-18 15:51 (UTC+0)*
-
-Three fixes and one check.
-
-1. The launcher no longer gets stuck when another program uses port 5000. Some programs (on this PC it was Salad) answer on port 5000, the port Firefall Reborn's local web server uses. The launcher took that program for its own server and stopped with 'could not create your account (404)'. Now it checks who answers; if it is not ours, it moves its web server to the next free port (5001 in the test) and tells the game to use that. Tested with the real game: account ready, world entered. Not covered yet: playing with a friend over Steam when host and guest end up on different ports.
-
-2. Every battleframe's level and XP now reach the game at login. Before, the game only learned them after the first kill, so the Dashboard's battleframe list was empty and a script error showed on every start. Now all five starter frames (and the frame you wear) are sent at login and after every XP award, the same way the original 2016 server did (it always sent the full list). In 4 test starts the old error showed once: a timing issue inside the game client remains. A second line, 'elitelevels cache', still shows in the log; it only matters at max level and the original server never listed starter frames there either.
-
-3. Codex datapads: an earlier check said Codex objects (13 of them around New Eden) draw nothing. That was wrong: they are small datapads lying flat on the ground and draw fine, with their yellow/blue glow (picture). What reading one does is not checked yet.
-
-4. Two other log errors looked at: one is in Red 5's own PvP end-of-match screen (not used here), and six missing particle textures are missing from Red 5's own game files too. Nothing of ours.
-
-Release date still TBA; nothing to download yet.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -116,7 +114,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 16:57 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 17:08 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
