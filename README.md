@@ -34,11 +34,25 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-18_164724_1.jpg"><img src="images/progress/2026-12-18_164724_1.jpg" width="49%" alt="New wandering encounter: The Birds"></a>
   <a href="images/progress/2026-12-18_162725_1.jpg"><img src="images/progress/2026-12-18_162725_1.jpg" width="49%" alt="SIN uplink towers stand at their outposts again"></a>
   <a href="images/progress/2026-12-18_155139_1.jpg"><img src="images/progress/2026-12-18_155139_1.jpg" width="49%" alt="Launcher port fix, frame levels at login, Codex check"></a>
   <a href="images/progress/2026-12-08_095559_1.jpg"><img src="images/progress/2026-12-08_095559_1.jpg" width="49%" alt="All 158 weapon models checked, fast travel follow-up"></a>
-  <a href="images/progress/2026-12-08_080205_1.jpg"><img src="images/progress/2026-12-08_080205_1.jpg" width="49%" alt="World map fast travel to outposts"></a>
 </p>
+
+**New wandering encounter: The Birds** - *2026-12-18 16:47 (UTC+0)*
+
+.
+
+Now and then (every 25-40 minutes while you are out in the open) a small Storm Kestrel nesting area turns up 40-60 m from you, with a map marker 'Storm Kestrel Nesting Area' and a chat line pointing the way. Three Storm Kestrel Nests sit there with kestrels about them. As the game's own text says, the birds are not normally hostile but they are incredibly territorial: come within 25 m and they attack. Destroy each nest with E; every nest you destroy brings 2 more kestrels. Destroy all three and everyone within 150 m gets 2,000 XP and 40-70 Crystite (plus the usual event Red Beans). The area goes away if nobody touches it for 15 minutes.
+
+The nests and the birds are the game's own (Storm Kestrel Nest, Storm Kestrel); the timing and the reward amounts are ours, because those were server data and are lost.
+
+Tested in game: the nests draw, the kestrels attack, all three nests destroyed paid +2,000 XP and +44 Crystite (picture). Not checked: the marker on the world map.
+
+Release date still TBA; nothing to download yet.
+
+---
 
 **SIN uplink towers stand at their outposts again** - *2026-12-18 16:27 (UTC+0)*
 
@@ -75,12 +89,6 @@ Release date still TBA; nothing to download yet.
 **All 158 weapon models checked, fast travel follow-up** - *2026-12-08 09:55 (UTC+0)*
 
 Two checks and one small fix. First, weapons: every distinct weapon model in the game data, 158 of them (player weapons, NPC weapons and carried objects such as bomb parts and crates), was put in the hands of an Accord Soldier and photographed in daylight. All 158 draw a textured model; none is white or missing. The screenshot is one sheet of 20 from that run. This is a rough check: the weapon is small in the picture, it is held by an NPC and seen in third person only, so a fine paint error would not show. Second, fast travel follow-up: the arrival spot was looked at for all 12 outposts that have a price, and each one puts you in the open at the outpost. The map menu's own rules were run too: it offers Teleport for Copacabana and Broken Shores, not for a watchtower, and after Broken Shores fell to the Chosen it hid the option and the server did not move the player. The map's resource scan mode also works: each outpost shows 'Resources Detected' with Crystite. The fix: the world map was only revealed on foot; driving into an area now reveals it as well. That fix is one line that calls the tested walking code, but it has not been driven yet: the test rig cannot hold a key down. Still to do by hand: that drive, clicking Teleport on the map with the mouse, and a second player at someone else's thumper.
-
----
-
-**World map fast travel to outposts** - *2026-12-08 08:02 (UTC+0)*
-
-Fast travel from the world map works again, as in the original. Open the map, right-click an outpost, pick Teleport and confirm: the outpost's price is taken from your Credits and you arrive there. The menu and the confirm step are the game's own; what was missing was the server's answer, so until now the choice did nothing. Prices are the ones recorded from the live game in November 2016: 50 Credits for Copacabana, up to 75 for the far outposts. Watchtowers have no price and cannot be travelled to, as before. An outpost held by the Chosen refuses. Tested: the client's own teleport request to Broken Shores, then Trans-Hub and Copacabana; 70, 65 and 50 Credits taken and the arrival on open ground each time (screenshot: arrival at Trans-Hub). With too few Credits nothing happens and chat says the price. Not known from the recordings: the exact spot the original put you on; ours is beside the outpost's centre. Not checked yet: the arrival spot at the other nine outposts, and clicking through the map menu by hand (the same request was sent by script).
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -100,7 +108,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 16:27 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 16:47 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

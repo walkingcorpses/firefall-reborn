@@ -2,6 +2,18 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-18 16:47 (UTC+0)** - New wandering encounter: The Birds.
+
+Now and then (every 25-40 minutes while you are out in the open) a small Storm Kestrel nesting area turns up 40-60 m from you, with a map marker 'Storm Kestrel Nesting Area' and a chat line pointing the way. Three Storm Kestrel Nests sit there with kestrels about them. As the game's own text says, the birds are not normally hostile but they are incredibly territorial: come within 25 m and they attack. Destroy each nest with E; every nest you destroy brings 2 more kestrels. Destroy all three and everyone within 150 m gets 2,000 XP and 40-70 Crystite (plus the usual event Red Beans). The area goes away if nobody touches it for 15 minutes.
+
+The nests and the birds are the game's own (Storm Kestrel Nest, Storm Kestrel); the timing and the reward amounts are ours, because those were server data and are lost.
+
+Tested in game: the nests draw, the kestrels attack, all three nests destroyed paid +2,000 XP and +44 Crystite (picture). Not checked: the marker on the world map.
+
+Release date still TBA; nothing to download yet.
+
+  ![New wandering encounter: The Birds](images/progress/2026-12-18_164724_1.jpg)
+
 - **2026-12-18 16:27 (UTC+0)** - The SIN uplink towers now stand at their outposts all the time, as in the original.
 
 Before, the uplink tower of Broken Shores, Northern Shores and Nutretic Processing only appeared when the Chosen attacked, so those outposts stood empty the rest of the time. Now each tower stands there from the start, facing the way it did in the 2016 recording and with its original lights and screens (the siege towers had neither).
