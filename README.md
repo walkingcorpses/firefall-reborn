@@ -34,11 +34,27 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-18_155139_1.jpg"><img src="images/progress/2026-12-18_155139_1.jpg" width="49%" alt="Launcher port fix, frame levels at login, Codex check"></a>
   <a href="images/progress/2026-12-08_095559_1.jpg"><img src="images/progress/2026-12-08_095559_1.jpg" width="49%" alt="All 158 weapon models checked, fast travel follow-up"></a>
   <a href="images/progress/2026-12-08_080205_1.jpg"><img src="images/progress/2026-12-08_080205_1.jpg" width="49%" alt="World map fast travel to outposts"></a>
   <a href="images/progress/2026-12-08_074846_1.jpg"><img src="images/progress/2026-12-08_074846_1.jpg" width="49%" alt="Thumper items checked with the real items, cleaner ending"></a>
-  <a href="images/progress/2026-12-08_065542_1.jpg"><img src="images/progress/2026-12-08_065542_1.jpg" width="49%" alt="Original thumpers, and fallen outposts turn the map red"></a>
 </p>
+
+**Launcher port fix, frame levels at login, Codex check** - *2026-12-18 15:51 (UTC+0)*
+
+Three fixes and one check.
+
+1. The launcher no longer gets stuck when another program uses port 5000. Some programs (on this PC it was Salad) answer on port 5000, the port Firefall Reborn's local web server uses. The launcher took that program for its own server and stopped with 'could not create your account (404)'. Now it checks who answers; if it is not ours, it moves its web server to the next free port (5001 in the test) and tells the game to use that. Tested with the real game: account ready, world entered. Not covered yet: playing with a friend over Steam when host and guest end up on different ports.
+
+2. Every battleframe's level and XP now reach the game at login. Before, the game only learned them after the first kill, so the Dashboard's battleframe list was empty and a script error showed on every start. Now all five starter frames (and the frame you wear) are sent at login and after every XP award, the same way the original 2016 server did (it always sent the full list). In 4 test starts the old error showed once: a timing issue inside the game client remains. A second line, 'elitelevels cache', still shows in the log; it only matters at max level and the original server never listed starter frames there either.
+
+3. Codex datapads: an earlier check said Codex objects (13 of them around New Eden) draw nothing. That was wrong: they are small datapads lying flat on the ground and draw fine, with their yellow/blue glow (picture). What reading one does is not checked yet.
+
+4. Two other log errors looked at: one is in Red 5's own PvP end-of-match screen (not used here), and six missing particle textures are missing from Red 5's own game files too. Nothing of ours.
+
+Release date still TBA; nothing to download yet.
+
+---
 
 **All 158 weapon models checked, fast travel follow-up** - *2026-12-08 09:55 (UTC+0)*
 
@@ -55,12 +71,6 @@ Fast travel from the world map works again, as in the original. Open the map, ri
 **Thumper items checked with the real items, cleaner ending** - *2026-12-08 07:48 (UTC+0)*
 
 Follow-up on the original thumpers. Three things. First: three thumper items have now been tried through the real item path (take it from the inventory and use it), not only with a test command. Personal Thumper III, Squad Thumper III and Personal Tiki Thumper III each call down their own thumper, with their own model and name on the tracker entry; the screenshot shows the Tiki one. Second: the ending is cleaner. When the dig is done the thumper now reports itself completed, the tracker entry leaves at once, and then it lifts off. Before, the entry stayed on screen reading 'Thumping' with a stopped timer for the whole lift-off. Third, for anyone who read the last note: the picture freezes seen during testing were not in the game. The game kept drawing the whole time; it was our test screenshot tool going stale, and that tool is fixed. Not covered yet: a second player standing at someone else's thumper, and sending a thumper back early. How long the original stayed on 'completed' before lifting off is not known, ours is 2 seconds. Next: the glider and teleport screens, now that the client knows the outposts.
-
----
-
-**Original thumpers, and fallen outposts turn the map red** - *2026-12-08 06:55 (UTC+0)*
-
-Thumper items now call down the original thumper. Until now every thumper item showed as the same Accord Thumper with our own stand-in progress bar. Now the game client draws the thumper that belongs to the item (Personal, Squad, Tiki, each with its own model) and its original displays, exactly as it did on the live servers: the tracker entry on the right with the thumper's name, 'Defend <player>'s Thumper', the distance, a timer with the state (Initializing, then Thumping) and the Integrity and Capacity bars, plus the Thumper Status ring floating above the thumper. Integrity drops as creatures hit it; at zero the thumper is destroyed and the entry goes away. When the dig completes the thumper lifts off and the rewards are paid as before. Compared with a 2016 player screenshot: the tracker lines are the same. How: the original game sent a thumper as its own kind of object (a resource node), which our server never did; the object's layout and state numbers were read out of the 2016 client itself. Second fix: when the Chosen take an outpost in a siege, the land around it now turns red on the world map, as in the original (before, only the icon changed). The cause was on our side: the server was holding back the outpost's change of owner. Not covered yet: tested with one player and the Personal Thumper II; Squad and Tiki thumpers and a second player still need a check, and sending a thumper back early is not built. Next: more side-by-side checks against original screenshots.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -80,7 +90,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-08 09:55 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 15:51 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

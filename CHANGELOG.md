@@ -2,6 +2,20 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-18 15:51 (UTC+0)** - Three fixes and one check.
+
+1. The launcher no longer gets stuck when another program uses port 5000. Some programs (on this PC it was Salad) answer on port 5000, the port Firefall Reborn's local web server uses. The launcher took that program for its own server and stopped with 'could not create your account (404)'. Now it checks who answers; if it is not ours, it moves its web server to the next free port (5001 in the test) and tells the game to use that. Tested with the real game: account ready, world entered. Not covered yet: playing with a friend over Steam when host and guest end up on different ports.
+
+2. Every battleframe's level and XP now reach the game at login. Before, the game only learned them after the first kill, so the Dashboard's battleframe list was empty and a script error showed on every start. Now all five starter frames (and the frame you wear) are sent at login and after every XP award, the same way the original 2016 server did (it always sent the full list). In 4 test starts the old error showed once: a timing issue inside the game client remains. A second line, 'elitelevels cache', still shows in the log; it only matters at max level and the original server never listed starter frames there either.
+
+3. Codex datapads: an earlier check said Codex objects (13 of them around New Eden) draw nothing. That was wrong: they are small datapads lying flat on the ground and draw fine, with their yellow/blue glow (picture). What reading one does is not checked yet.
+
+4. Two other log errors looked at: one is in Red 5's own PvP end-of-match screen (not used here), and six missing particle textures are missing from Red 5's own game files too. Nothing of ours.
+
+Release date still TBA; nothing to download yet.
+
+  ![Launcher port fix, frame levels at login, Codex check](images/progress/2026-12-18_155139_1.jpg)
+
 - **2026-12-08 09:55 (UTC+0)** - Two checks and one small fix. First, weapons: every distinct weapon model in the game data, 158 of them (player weapons, NPC weapons and carried objects such as bomb parts and crates), was put in the hands of an Accord Soldier and photographed in daylight. All 158 draw a textured model; none is white or missing. The screenshot is one sheet of 20 from that run. This is a rough check: the weapon is small in the picture, it is held by an NPC and seen in third person only, so a fine paint error would not show. Second, fast travel follow-up: the arrival spot was looked at for all 12 outposts that have a price, and each one puts you in the open at the outpost. The map menu's own rules were run too: it offers Teleport for Copacabana and Broken Shores, not for a watchtower, and after Broken Shores fell to the Chosen it hid the option and the server did not move the player. The map's resource scan mode also works: each outpost shows 'Resources Detected' with Crystite. The fix: the world map was only revealed on foot; driving into an area now reveals it as well. That fix is one line that calls the tested walking code, but it has not been driven yet: the test rig cannot hold a key down. Still to do by hand: that drive, clicking Teleport on the map with the mouse, and a second player at someone else's thumper.
 
   ![All 158 weapon models checked, fast travel follow-up](images/progress/2026-12-08_095559_1.jpg)
