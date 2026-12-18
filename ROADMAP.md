@@ -432,6 +432,17 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-18 16:27 (UTC+0): The SIN uplink towers now stand at their outposts all the time, as in the original.
+
+Before, the uplink tower of Broken Shores, Northern Shores and Nutretic Processing only appeared when the Chosen attacked, so those outposts stood empty the rest of the time. Now each tower stands there from the start, facing the way it did in the 2016 recording and with its original lights and screens (the siege towers had neither).
+
+How it plays: when the Chosen attack, they go for the tower that is already there. Hold it and it stays. If it falls it is gone; use the homing beacon and defend it to reclaim the outpost, and a new tower stands there again. If nobody reclaims it, the outpost has no tower until the next attack.
+
+Tested in game at Broken Shores: two attacks held (the same tower both times), one where the tower fell and the outpost was reclaimed (new tower, used again by the next attack), and a picture with and without the tower (left: standing, right: destroyed). An attack at Northern Shores also used its standing tower. Nutretic Processing was not looked at in game.
+
+Also checked: the Codex datapads from the last update. The only achievement that counts codices is 'Codex Collector: Homecoming' (4 codices inside the Homecoming mission), and the 2016 game has no codex screen, so the open-world datapads did nothing you could see back then either.
+
+Release date still TBA; nothing to download yet.
 - 2026-12-18 15:51 (UTC+0): Three fixes and one check.
 
 1. The launcher no longer gets stuck when another program uses port 5000. Some programs (on this PC it was Salad) answer on port 5000, the port Firefall Reborn's local web server uses. The launcher took that program for its own server and stopped with 'could not create your account (404)'. Now it checks who answers; if it is not ours, it moves its web server to the next free port (5001 in the test) and tells the game to use that. Tested with the real game: account ready, world entered. Not covered yet: playing with a friend over Steam when host and guest end up on different ports.

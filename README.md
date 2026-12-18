@@ -34,11 +34,27 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-18_162725_1.jpg"><img src="images/progress/2026-12-18_162725_1.jpg" width="49%" alt="SIN uplink towers stand at their outposts again"></a>
   <a href="images/progress/2026-12-18_155139_1.jpg"><img src="images/progress/2026-12-18_155139_1.jpg" width="49%" alt="Launcher port fix, frame levels at login, Codex check"></a>
   <a href="images/progress/2026-12-08_095559_1.jpg"><img src="images/progress/2026-12-08_095559_1.jpg" width="49%" alt="All 158 weapon models checked, fast travel follow-up"></a>
   <a href="images/progress/2026-12-08_080205_1.jpg"><img src="images/progress/2026-12-08_080205_1.jpg" width="49%" alt="World map fast travel to outposts"></a>
-  <a href="images/progress/2026-12-08_074846_1.jpg"><img src="images/progress/2026-12-08_074846_1.jpg" width="49%" alt="Thumper items checked with the real items, cleaner ending"></a>
 </p>
+
+**SIN uplink towers stand at their outposts again** - *2026-12-18 16:27 (UTC+0)*
+
+The SIN uplink towers now stand at their outposts all the time, as in the original.
+
+Before, the uplink tower of Broken Shores, Northern Shores and Nutretic Processing only appeared when the Chosen attacked, so those outposts stood empty the rest of the time. Now each tower stands there from the start, facing the way it did in the 2016 recording and with its original lights and screens (the siege towers had neither).
+
+How it plays: when the Chosen attack, they go for the tower that is already there. Hold it and it stays. If it falls it is gone; use the homing beacon and defend it to reclaim the outpost, and a new tower stands there again. If nobody reclaims it, the outpost has no tower until the next attack.
+
+Tested in game at Broken Shores: two attacks held (the same tower both times), one where the tower fell and the outpost was reclaimed (new tower, used again by the next attack), and a picture with and without the tower (left: standing, right: destroyed). An attack at Northern Shores also used its standing tower. Nutretic Processing was not looked at in game.
+
+Also checked: the Codex datapads from the last update. The only achievement that counts codices is 'Codex Collector: Homecoming' (4 codices inside the Homecoming mission), and the 2016 game has no codex screen, so the open-world datapads did nothing you could see back then either.
+
+Release date still TBA; nothing to download yet.
+
+---
 
 **Launcher port fix, frame levels at login, Codex check** - *2026-12-18 15:51 (UTC+0)*
 
@@ -65,12 +81,6 @@ Two checks and one small fix. First, weapons: every distinct weapon model in the
 **World map fast travel to outposts** - *2026-12-08 08:02 (UTC+0)*
 
 Fast travel from the world map works again, as in the original. Open the map, right-click an outpost, pick Teleport and confirm: the outpost's price is taken from your Credits and you arrive there. The menu and the confirm step are the game's own; what was missing was the server's answer, so until now the choice did nothing. Prices are the ones recorded from the live game in November 2016: 50 Credits for Copacabana, up to 75 for the far outposts. Watchtowers have no price and cannot be travelled to, as before. An outpost held by the Chosen refuses. Tested: the client's own teleport request to Broken Shores, then Trans-Hub and Copacabana; 70, 65 and 50 Credits taken and the arrival on open ground each time (screenshot: arrival at Trans-Hub). With too few Credits nothing happens and chat says the price. Not known from the recordings: the exact spot the original put you on; ours is beside the outpost's centre. Not checked yet: the arrival spot at the other nine outposts, and clicking through the map menu by hand (the same request was sent by script).
-
----
-
-**Thumper items checked with the real items, cleaner ending** - *2026-12-08 07:48 (UTC+0)*
-
-Follow-up on the original thumpers. Three things. First: three thumper items have now been tried through the real item path (take it from the inventory and use it), not only with a test command. Personal Thumper III, Squad Thumper III and Personal Tiki Thumper III each call down their own thumper, with their own model and name on the tracker entry; the screenshot shows the Tiki one. Second: the ending is cleaner. When the dig is done the thumper now reports itself completed, the tracker entry leaves at once, and then it lifts off. Before, the entry stayed on screen reading 'Thumping' with a stopped timer for the whole lift-off. Third, for anyone who read the last note: the picture freezes seen during testing were not in the game. The game kept drawing the whole time; it was our test screenshot tool going stale, and that tool is fixed. Not covered yet: a second player standing at someone else's thumper, and sending a thumper back early. How long the original stayed on 'completed' before lifting off is not known, ours is 2 seconds. Next: the glider and teleport screens, now that the client knows the outposts.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -90,7 +100,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 15:51 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 16:27 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
