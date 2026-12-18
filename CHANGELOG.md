@@ -2,6 +2,18 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-18 16:57 (UTC+0)** - New wandering encounter: Captive Civilians (the wiki's 'Distress Call').
+
+When you are near Broken Shores or Nutretic Processing (the two places the original had it), every 25-40 minutes a bandit camp can turn up 120-220 m from the outpost, with the map marker 'Captive Civilians' and a chat line pointing the way. Three Civilian Cages stand there, each with a Captive Civilian inside, guarded by Black Hills bandits and two Bandit Hounds. Come within 35 m and they attack (with the camp's own lines, like 'Huh? Aw man! How'd you find us!?'). Once the gang is down, open each cage with E: the civilian walks out to the middle of the camp, thanks you ('We'll rest up then head back to town, thanks again.') and drops 15-25 Crystite for you. Free all three and everyone within 150 m gets 1,500 XP (plus the usual event Red Beans).
+
+The cages, civilians, bandits, marker and lines are the game's own; the camp spots, timing and reward amounts are ours, because those were server data and are lost.
+
+Tested in game: cages, marker and gang show; the gang attacked; all three cages opened; the civilians walked out to the middle (picture) and dropped Crystite; 1,500 XP paid. Not done yet: the cage's opening animation (the cage looks shut, the civilian walks out through the bars), the pirate camp near Sunken Harbor and its VIP civilians.
+
+Release date still TBA; nothing to download yet.
+
+  ![New wandering encounter: Captive Civilians](images/progress/2026-12-18_165757_1.jpg)
+
 - **2026-12-18 16:47 (UTC+0)** - New wandering encounter: The Birds.
 
 Now and then (every 25-40 minutes while you are out in the open) a small Storm Kestrel nesting area turns up 40-60 m from you, with a map marker 'Storm Kestrel Nesting Area' and a chat line pointing the way. Three Storm Kestrel Nests sit there with kestrels about them. As the game's own text says, the birds are not normally hostile but they are incredibly territorial: come within 25 m and they attack. Destroy each nest with E; every nest you destroy brings 2 more kestrels. Destroy all three and everyone within 150 m gets 2,000 XP and 40-70 Crystite (plus the usual event Red Beans). The area goes away if nobody touches it for 15 minutes.

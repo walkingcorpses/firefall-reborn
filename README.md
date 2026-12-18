@@ -34,11 +34,25 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-18_165757_1.jpg"><img src="images/progress/2026-12-18_165757_1.jpg" width="49%" alt="New wandering encounter: Captive Civilians"></a>
   <a href="images/progress/2026-12-18_164724_1.jpg"><img src="images/progress/2026-12-18_164724_1.jpg" width="49%" alt="New wandering encounter: The Birds"></a>
   <a href="images/progress/2026-12-18_162725_1.jpg"><img src="images/progress/2026-12-18_162725_1.jpg" width="49%" alt="SIN uplink towers stand at their outposts again"></a>
   <a href="images/progress/2026-12-18_155139_1.jpg"><img src="images/progress/2026-12-18_155139_1.jpg" width="49%" alt="Launcher port fix, frame levels at login, Codex check"></a>
-  <a href="images/progress/2026-12-08_095559_1.jpg"><img src="images/progress/2026-12-08_095559_1.jpg" width="49%" alt="All 158 weapon models checked, fast travel follow-up"></a>
 </p>
+
+**New wandering encounter: Captive Civilians** - *2026-12-18 16:57 (UTC+0)*
+
+(the wiki's 'Distress Call').
+
+When you are near Broken Shores or Nutretic Processing (the two places the original had it), every 25-40 minutes a bandit camp can turn up 120-220 m from the outpost, with the map marker 'Captive Civilians' and a chat line pointing the way. Three Civilian Cages stand there, each with a Captive Civilian inside, guarded by Black Hills bandits and two Bandit Hounds. Come within 35 m and they attack (with the camp's own lines, like 'Huh? Aw man! How'd you find us!?'). Once the gang is down, open each cage with E: the civilian walks out to the middle of the camp, thanks you ('We'll rest up then head back to town, thanks again.') and drops 15-25 Crystite for you. Free all three and everyone within 150 m gets 1,500 XP (plus the usual event Red Beans).
+
+The cages, civilians, bandits, marker and lines are the game's own; the camp spots, timing and reward amounts are ours, because those were server data and are lost.
+
+Tested in game: cages, marker and gang show; the gang attacked; all three cages opened; the civilians walked out to the middle (picture) and dropped Crystite; 1,500 XP paid. Not done yet: the cage's opening animation (the cage looks shut, the civilian walks out through the bars), the pirate camp near Sunken Harbor and its VIP civilians.
+
+Release date still TBA; nothing to download yet.
+
+---
 
 **New wandering encounter: The Birds** - *2026-12-18 16:47 (UTC+0)*
 
@@ -83,12 +97,6 @@ Three fixes and one check.
 4. Two other log errors looked at: one is in Red 5's own PvP end-of-match screen (not used here), and six missing particle textures are missing from Red 5's own game files too. Nothing of ours.
 
 Release date still TBA; nothing to download yet.
-
----
-
-**All 158 weapon models checked, fast travel follow-up** - *2026-12-08 09:55 (UTC+0)*
-
-Two checks and one small fix. First, weapons: every distinct weapon model in the game data, 158 of them (player weapons, NPC weapons and carried objects such as bomb parts and crates), was put in the hands of an Accord Soldier and photographed in daylight. All 158 draw a textured model; none is white or missing. The screenshot is one sheet of 20 from that run. This is a rough check: the weapon is small in the picture, it is held by an NPC and seen in third person only, so a fine paint error would not show. Second, fast travel follow-up: the arrival spot was looked at for all 12 outposts that have a price, and each one puts you in the open at the outpost. The map menu's own rules were run too: it offers Teleport for Copacabana and Broken Shores, not for a watchtower, and after Broken Shores fell to the Chosen it hid the option and the server did not move the player. The map's resource scan mode also works: each outpost shows 'Resources Detected' with Crystite. The fix: the world map was only revealed on foot; driving into an area now reveals it as well. That fix is one line that calls the tested walking code, but it has not been driven yet: the test rig cannot hold a key down. Still to do by hand: that drive, clicking Teleport on the map with the mouse, and a second player at someone else's thumper.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -108,7 +116,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 16:47 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 43%** (49 of 145 roadmap items done) - last update 2026-12-18 16:57 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|
