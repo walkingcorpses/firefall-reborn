@@ -2,6 +2,23 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-18 17:15 (UTC+0)** - Four Chosen dailies join the daily missions.
+
+Each day you get 3 daily missions at random from a pool (as the wiki's 'Daily Mission' page describes). Until now the Chosen dailies were left out because the world had no Chosen in it. Now that Chosen drop pods, strike teams, Chosen thumpers and outpost sieges happen, four of them are in the pool:
+- DAILY: The Unstoppable Force: kill 3 Chosen Juggernauts (the count from the wiki)
+- DAILY: Chosen Hunter: defeat 15 Chosen (the data has no count; 15 is ours)
+- DAILY: Follow the Smoke Trail: destroy a Chosen drop pod
+- DAILY: Circle the Wagons: hold an outpost against a siege, or reclaim one
+The pool is now 14 missions. Rewards are the same as the other dailies (1,000 XP and 50 Crystite, ours).
+
+Still left out: the Chosen dailies about blockades, harvesters, watchtowers, convoys, elite Chosen and headshot kills, because those systems do not exist yet.
+
+Checked: the server self-test (14 in the pool, 3 a day, a new pick each day) and a siege run in game without errors. Because the day's 3 are random, none of the four new ones came up in my test runs, so I have not seen one complete in play yet; they count the same way as the other dailies.
+
+Also checked weather: the 2016 game has no weather message and no weather screen (rain and fog are the map's own scenery), so there is nothing for the server to send; day and night already run at the original speed.
+
+Release date still TBA; nothing to download yet.
+
 - **2026-12-18 17:08 (UTC+0)** - New wandering encounter: LGV Ambush.
 
 While you are driving an LGV, every 20-35 minutes an ambush site can turn up 70-100 m from you: three Wrecked LGVs, a Civilian Hostage calling for help, and an Anti-LGV mine nearby. Drive within 3 m of the mine and your LGV is destroyed and you are thrown out, so watch for it, or disarm it on foot with E. Come within 30 m and six Black Hills bandits attack you; two of them shoot the hostage. With every bandit down a reward crate appears with the map marker 'Bandit Ambush Reward': opening it gives everyone within 150 m 1,500 XP and 30-50 Crystite, twice that if the hostage is still alive.
