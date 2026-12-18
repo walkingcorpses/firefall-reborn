@@ -1,5 +1,11 @@
 [
  {
+  "file": "images/progress/2026-12-18_173339_1.jpg",
+  "caption": "Mission 01: into WARCOM",
+  "text": "Campaign, Mission 01 \"Everything is Shadow\" - the road to WARCOM. After Lieutenant Draper's briefing in Copacabana, your first glide ticks off \"Use Glider to Travel to WARCOM\". At the WARCOM door stands the original \"Enter Mission\" device, placed where the 2016 live-server recording saw it. Press E there and \"Travel to WARCOM\" is done: you load into the mission's own map (Everything is Shadow), at the way in its zone file marks. Inside, the tracker goes quiet on purpose: the game data hides the \"Follow Fuller through WARCOM\" step from the tracker, as the original did. WARCOM's inside (Fuller, the Aranha, the stealth Chosen fight) is the next part; until then a second device just inside takes you back out to the door. Also fixed: story missions now come back in the tracker after any zone change.",
+  "when": "2026-12-18 17:33 (UTC+0)"
+ },
+ {
   "file": "images/progress/2026-12-18_170819_1.jpg",
   "caption": "New wandering encounter: LGV Ambush",
   "text": "New wandering encounter: LGV Ambush.\n\nWhile you are driving an LGV, every 20-35 minutes an ambush site can turn up 70-100 m from you: three Wrecked LGVs, a Civilian Hostage calling for help, and an Anti-LGV mine nearby. Drive within 3 m of the mine and your LGV is destroyed and you are thrown out, so watch for it, or disarm it on foot with E. Come within 30 m and six Black Hills bandits attack you; two of them shoot the hostage. With every bandit down a reward crate appears with the map marker 'Bandit Ambush Reward': opening it gives everyone within 150 m 1,500 XP and 30-50 Crystite, twice that if the hostage is still alive.\n\nThe wrecks, mine, hostage, bandits and marker are the game's own; the timing and reward amounts are ours, because those were server data and are lost.\n\nTested in game: wrecks, hostage and bandits draw (picture); with two bandits shooting it the hostage lasted about a minute; both payouts (hostage alive = double, hostage dead) worked. Not tested in play: the mine blowing up a driven LGV (the code is in, but a test run cannot drive). No explosion or teleport-in effects yet.\n\nRelease date still TBA; nothing to download yet.",

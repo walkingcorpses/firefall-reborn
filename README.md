@@ -34,11 +34,17 @@ whole world on your PC, so the game starts again and keeps working.
 
 <!--SHOTS-->
 <p align="center">
+  <a href="images/progress/2026-12-18_173339_1.jpg"><img src="images/progress/2026-12-18_173339_1.jpg" width="49%" alt="Mission 01: into WARCOM"></a>
   <a href="images/progress/2026-12-18_170819_1.jpg"><img src="images/progress/2026-12-18_170819_1.jpg" width="49%" alt="New wandering encounter: LGV Ambush"></a>
   <a href="images/progress/2026-12-18_165757_1.jpg"><img src="images/progress/2026-12-18_165757_1.jpg" width="49%" alt="New wandering encounter: Captive Civilians"></a>
   <a href="images/progress/2026-12-18_164724_1.jpg"><img src="images/progress/2026-12-18_164724_1.jpg" width="49%" alt="New wandering encounter: The Birds"></a>
-  <a href="images/progress/2026-12-18_162725_1.jpg"><img src="images/progress/2026-12-18_162725_1.jpg" width="49%" alt="SIN uplink towers stand at their outposts again"></a>
 </p>
+
+**Mission 01: into WARCOM** - *2026-12-18 17:33 (UTC+0)*
+
+Campaign, Mission 01 "Everything is Shadow" - the road to WARCOM. After Lieutenant Draper's briefing in Copacabana, your first glide ticks off "Use Glider to Travel to WARCOM". At the WARCOM door stands the original "Enter Mission" device, placed where the 2016 live-server recording saw it. Press E there and "Travel to WARCOM" is done: you load into the mission's own map (Everything is Shadow), at the way in its zone file marks. Inside, the tracker goes quiet on purpose: the game data hides the "Follow Fuller through WARCOM" step from the tracker, as the original did. WARCOM's inside (Fuller, the Aranha, the stealth Chosen fight) is the next part; until then a second device just inside takes you back out to the door. Also fixed: story missions now come back in the tracker after any zone change.
+
+---
 
 **New wandering encounter: LGV Ambush** - *2026-12-18 17:08 (UTC+0)*
 
@@ -79,22 +85,6 @@ The nests and the birds are the game's own (Storm Kestrel Nest, Storm Kestrel); 
 Tested in game: the nests draw, the kestrels attack, all three nests destroyed paid +2,000 XP and +44 Crystite (picture). Not checked: the marker on the world map.
 
 Release date still TBA; nothing to download yet.
-
----
-
-**SIN uplink towers stand at their outposts again** - *2026-12-18 16:27 (UTC+0)*
-
-The SIN uplink towers now stand at their outposts all the time, as in the original.
-
-Before, the uplink tower of Broken Shores, Northern Shores and Nutretic Processing only appeared when the Chosen attacked, so those outposts stood empty the rest of the time. Now each tower stands there from the start, facing the way it did in the 2016 recording and with its original lights and screens (the siege towers had neither).
-
-How it plays: when the Chosen attack, they go for the tower that is already there. Hold it and it stays. If it falls it is gone; use the homing beacon and defend it to reclaim the outpost, and a new tower stands there again. If nobody reclaims it, the outpost has no tower until the next attack.
-
-Tested in game at Broken Shores: two attacks held (the same tower both times), one where the tower fell and the outpost was reclaimed (new tower, used again by the next attack), and a picture with and without the tower (left: standing, right: destroyed). An attack at Northern Shores also used its standing tower. Nutretic Processing was not looked at in game.
-
-Also checked: the Codex datapads from the last update. The only achievement that counts codices is 'Codex Collector: Homecoming' (4 codices inside the Homecoming mission), and the 2016 game has no codex screen, so the open-world datapads did nothing you could see back then either.
-
-Release date still TBA; nothing to download yet.
 <!--/SHOTS-->
 
 Newer screenshots are added here as the project moves along; the full history is in [CHANGELOG.md](CHANGELOG.md).
@@ -114,7 +104,7 @@ Newer screenshots are added here as the project moves along; the full history is
 ## Progress
 
 <!--PROGRESS-->
-**Overall: `█████████░░░░░░░░░░░` 44%** (49 of 145 roadmap items done) - last update 2026-12-18 17:15 (UTC+0)
+**Overall: `█████████░░░░░░░░░░░` 44%** (49 of 145 roadmap items done) - last update 2026-12-18 17:33 (UTC+0)
 
 | Phase | Progress | Done |
 |---|---|---|

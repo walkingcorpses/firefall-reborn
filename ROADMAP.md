@@ -138,8 +138,8 @@ pc <typeId>` or `\horde <typeId> [count [radius]]` (type 528 = Melded Aranha) wa
       position), 472's Strifebringers + Cpl Platt and 474's signature source (no positions), 639/635/671/377/479 (client UI
       or no position), Chosen dailies 662/664/665/667/668/672 (no blockades/harvesters/watchtowers/convoys/elite or headshot counts; 239/434/663/669 are in since 2026-12-18), resonator donations 437/440/441 (no
       donation system), Accord (instanced) missions = "Campaign" below, other zones (Sertao 536/539/588).
-- [~] **Campaign (golden path)**: Accord missions 1-22 in order (Everything is Shadow ... Homecoming), level gates 9-18+
-- [ ] **Arcs and job boards**: 233 named open-world story/job lines (Indexing the Shipments, Chain Reaction, ...)
+- [~] **Campaign (golden path)**: Accord missions 1-22 in order (Everything is Shadow ... Homecoming), level gates 9-18+. Mission 01 so far: Draper's briefing (2026-11-18), glide = objective 1, the "Enter Mission" prop at the WARCOM door takes you into the mission map (zone 1100) (2026-12-18); WARCOM's inside (Fuller and the fights) not yet
+- [ ] **Arcs and job boards**: 233 named open-world story/job lines (Indexing the Shipments, Chain Reaction, ...). Checked 2026-12-18: the 2016 client has the Job Board screen (terminal ARC_JOB_BOARD, Game.GetArcJobs, Game.RequestStartArc/RequestCancelArc), but the server message that fills it (the job list for a board) is unknown - PIN's own RequestArcJobs command has `var message = ?` - and none of our recordings opens a job board; many named arcs are pre-2014 PvP-map content (Wetlands, Harbor Side...).
 - [~] **Daily and repeatable** missions, **bounties**, **challenges**, mission ledger UI _(started 2026-12-04)_: counting dailies (3 a day at random, MatrixSession.Dailies.cs) and the location dailies are in (see "All original missions"); since 2026-12-18 the pool also has the Chosen dailies the world now supports: 434 The Unstoppable Force (3 Juggernauts), 239 Chosen Hunter, 663 Follow the Smoke Trail (drop pods), 669 Circle the Wagons (an outpost siege held or reclaimed). Not yet: 662/664/665/667/668/672 (blockades, harvesters, watchtowers, elites, convoys, headshot kills), bounties, challenges, ledger.
 - [~] Mission waypoints, map markers (398), UI hints, tutorials (410 tutorial cards) _(started 2026-11-18 15:02 (UTC+0))_
 - [~] XP, levels, **elite ranks**, battleframe levels, certification points, perks
@@ -178,7 +178,7 @@ pc <typeId>` or `\horde <typeId> [count [radius]]` (type 528 = Melded Aranha) wa
       back in 75 s (+15 s per part) while creatures attack it; 1500 XP per part, 3500 XP + 100 Crystite on repair (wiki
       rewards), Reuse and Recycle (25) counts; the wreck comes back after 15 min. Tested end to end in the real client.
       Moved on: deposits and wrecks in the other zones go with "The 5 open-world zones" (none recorded outside New Eden)
-- [ ] **Fabrication/crafting**: 284 recipes, quality, tinkering, salvage
+- [ ] **Fabrication/crafting**: 284 recipes, quality, tinkering, salvage. Checked 2026-12-18: BLOCKED in the 2016 client - its Workbench terminal opens only Red 5's own "Crafting - Coming soon" teaser (gui Panels/Teaser), the FabTest panel is empty, and the client sends no Fabrication command; the protocol (8 Fabrication commands + responses) is there, so this needs a new crafting screen first (Phase 6 UI work).
 - [~] Inventory, stash, equipment, **weapon and gear stats**, perks/certs, loadouts, battleframe swap station
 - [~] **Vehicles**: 173 vehicle records - light ground vehicles (Mount up!), gliders, call-down, driving physics, weapons
 - [x] **Vehicle and glider-pad rentals**: the shops' "Activate Rental" items (Cobra K-12, Cheetah, Locust; Crystalwing and _(done 2026-11-26 04:00 (UTC+0))_
@@ -432,6 +432,7 @@ money anywhere**: RB is a special currency **earned in game for free**.
 - Real-money purchases, subscriptions, phone authenticator, account recovery and email flows
 
 ## Work log (newest first)
+- 2026-12-18 17:33 (UTC+0): Campaign, Mission 01 "Everything is Shadow" - the road to WARCOM. After Lieutenant Draper's briefing in Copacabana, your first glide ticks off "Use Glider to Travel to WARCOM". At the WARCOM door stands the original "Enter Mission" device, placed where the 2016 live-server recording saw it. Press E there and "Travel to WARCOM" is done: you load into the mission's own map (Everything is Shadow), at the way in its zone file marks. Inside, the tracker goes quiet on purpose: the game data hides the "Follow Fuller through WARCOM" step from the tracker, as the original did. WARCOM's inside (Fuller, the Aranha, the stealth Chosen fight) is the next part; until then a second device just inside takes you back out to the door. Also fixed: story missions now come back in the tracker after any zone change.
 - 2026-12-18 17:15 (UTC+0): Four Chosen dailies join the daily missions.
 
 Each day you get 3 daily missions at random from a pool (as the wiki's 'Daily Mission' page describes). Until now the Chosen dailies were left out because the world had no Chosen in it. Now that Chosen drop pods, strike teams, Chosen thumpers and outpost sieges happen, four of them are in the pool:

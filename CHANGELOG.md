@@ -2,6 +2,10 @@
 
 Newest first. Release date: TBA.
 
+- **2026-12-18 17:33 (UTC+0)** - Campaign, Mission 01 "Everything is Shadow" - the road to WARCOM. After Lieutenant Draper's briefing in Copacabana, your first glide ticks off "Use Glider to Travel to WARCOM". At the WARCOM door stands the original "Enter Mission" device, placed where the 2016 live-server recording saw it. Press E there and "Travel to WARCOM" is done: you load into the mission's own map (Everything is Shadow), at the way in its zone file marks. Inside, the tracker goes quiet on purpose: the game data hides the "Follow Fuller through WARCOM" step from the tracker, as the original did. WARCOM's inside (Fuller, the Aranha, the stealth Chosen fight) is the next part; until then a second device just inside takes you back out to the door. Also fixed: story missions now come back in the tracker after any zone change.
+
+  ![Mission 01: into WARCOM](images/progress/2026-12-18_173339_1.jpg)
+
 - **2026-12-18 17:15 (UTC+0)** - Four Chosen dailies join the daily missions.
 
 Each day you get 3 daily missions at random from a pool (as the wiki's 'Daily Mission' page describes). Until now the Chosen dailies were left out because the world had no Chosen in it. Now that Chosen drop pods, strike teams, Chosen thumpers and outpost sieges happen, four of them are in the pool:
